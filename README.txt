@@ -15,6 +15,3 @@ Recursos
 - Menu responsivo e link para pular ao conteúdo
 - 25 leituras curtas em botões e 8 temas de inclusão
 - Quiz com feedback
-
-Imagens
-A página utiliza imagens remotas de páginas institucionais (AT&T e UNICEF). É necessária conexão com a internet para carregá-las.
