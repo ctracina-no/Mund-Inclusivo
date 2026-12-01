@@ -692,6 +692,39 @@ nav a:hover {
     --soft: #172e47
 }
 
+/* Garante que todos os títulos e textos dentro dos cards fiquem claros no modo escuro */
+.dark-mode .article-card,
+.dark-mode .article-card strong,
+.dark-mode .topic-card,
+.dark-mode .topic-card strong,
+.dark-mode .article-intro h3,
+.dark-mode .modal-dialog h2 {
+    color: var(--ink);
+}
+
+.dark-mode .source-note,
+.dark-mode .hero-note,
+.dark-mode .floating-card small {
+    color: var(--muted);
+}
+
+.dark-mode .tag {
+    background: var(--soft);
+    color: #5eb0ff;
+}
+
+/* Alinhamento dos cards de inclusão e tamanho controlado dos ícones */
+.topic-card {
+    text-align: left;
+    color: var(--ink);
+}
+
+.topic-icon img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
 .dark-mode .site-header {
     background: #0b1524ed
 }
@@ -882,11 +915,66 @@ nav a:hover {
         font-size: .68rem
     }
 
-    .tools #contrast {
-        display: none
+    /* Mantém todos os recursos de acessibilidade disponíveis em telas pequenas. */
+    .tools {
+        flex-wrap: wrap;
+        justify-content: flex-end;
     }
 
     .modal-dialog {
         padding: 28px 22px
+    }
+}
+
+/* O alto contraste tem prioridade sobre o tema escuro. */
+.dark-mode.high-contrast {
+    --bg: #fff !important;
+    --surface: #fff !important;
+    --ink: #000 !important;
+    --muted: #222 !important;
+    --line: #000 !important;
+    --soft: #fff !important;
+    --blue: #0037ff !important;
+}
+
+.dark-mode.high-contrast body,
+.dark-mode.high-contrast .hero,
+.dark-mode.high-contrast .article-section {
+    background: #fff !important;
+    color: #000 !important;
+}
+
+.dark-mode.high-contrast .site-header,
+.dark-mode.high-contrast .floating-card,
+.dark-mode.high-contrast .quiz-area,
+.dark-mode.high-contrast .quiz-options button,
+.dark-mode.high-contrast .ghost {
+    background: #fff !important;
+    color: #000 !important;
+    border-color: #000 !important;
+}
+
+.dark-mode.high-contrast a,
+.dark-mode.high-contrast button,
+.dark-mode.high-contrast .tag,
+.dark-mode.high-contrast .read-link,
+.dark-mode.high-contrast em {
+    color: #0037ff !important;
+}
+
+/* Foco visível para navegação por teclado. */
+:focus-visible {
+    outline: 3px solid #ffbf00;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
     }
 }
