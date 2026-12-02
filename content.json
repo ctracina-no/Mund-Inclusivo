@@ -4,151 +4,351 @@
             "pt_title": "A transformação das redes sociais",
             "pt_text": "As redes democratizaram parte da comunicação: qualquer pessoa pode publicar e alcançar grandes públicos. Mas uma opinião sem evidências pode aparecer ao lado de uma informação especializada. Curtidas e visualizações indicam alcance, não necessariamente qualidade ou verdade.",
             "en_title": "How social media changed communication",
-            "en_text": "Social networks have made communication more open: anyone can publish and reach large audiences. But opinions without evidence can appear beside expert information. Likes and views measure reach, not necessarily quality or truth."
+            "en_text": "Social networks have made communication more open: anyone can publish and reach large audiences. But opinions without evidence can appear beside expert information. Likes and views measure reach, not necessarily quality or truth.",
+            "es_title": "La transformación de las redes sociales",
+            "es_text": "Las redes democratizaron parte de la comunicación: cualquier persona puede publicar y llegar a grandes públicos. Pero una opinión sin evidencias puede aparecer junto a información especializada. Los 'me gusta' y las visualizaciones indican alcance, no necesariamente calidad o verdad.",
+            "zh_title": "社交媒体的变革",
+            "zh_text": "社交网络使部分传播变得民主化：任何人都可以发布内容并触达广大受众。但缺乏证据的观点可能会与专业信息并列出现。点赞和浏览量代表传播范围，并不一定代表质量或真实性。",
+            "hi_title": "सोशल मीडिया का परिवर्तन",
+            "hi_text": "सोशल नेटवर्क ने संचार के एक हिस्से को लोकतांत्रिक बना दिया है: कोई भी व्यक्ति कुछ भी प्रकाशित कर सकता है और बड़े दर्शकों तक पहुंच सकता है। लेकिन बिना सबूत के राय विशेषज्ञ जानकारी के साथ दिखाई दे सकती है। लाइक्स और व्यूज पहुंच को दर्शाते हैं, जरूरी नहीं कि गुणवत्ता या सच्चाई को।",
+            "fr_title": "La transformation des réseaux sociaux",
+            "fr_text": "Les réseaux ont démocratisé une partie de la communication : n'importe qui peut publier et toucher de larges publics. Mais une opinion sans preuves peut apparaître à côté d'une information spécialisée. Les mentions « J'aime » et les vues indiquent la portée, pas nécessairement la qualité ou la vérité."
         },
         {
             "pt_title": "A economia da atenção",
             "pt_text": "A atenção tem valor econômico. Plataformas usam recomendações, notificações, rolagem infinita e reprodução automática para manter usuários interessados. Conteúdos emocionais podem prender a atenção, embora não sejam necessariamente os mais confiáveis ou profundos.",
             "en_title": "The attention economy",
-            "en_text": "Attention has economic value. Platforms use recommendations, notifications, infinite scrolling and autoplay to keep users engaged. Emotional content can attract attention without being the most reliable or thoughtful."
+            "en_text": "Attention has economic value. Platforms use recommendations, notifications, infinite scrolling and autoplay to keep users engaged. Emotional content can attract attention without being the most reliable or thoughtful.",
+            "es_title": "La economía de la atención",
+            "es_text": "La atención tiene valor económico. Las plataformas utilizan recomendaciones, notificaciones, desplazamiento infinito y reproducción automática para mantener el interés de los usuarios. Los contenidos emocionales pueden captar la atención, aunque no sean necesariamente los más confiables o profundos.",
+            "zh_title": "注意力经济",
+            "zh_text": "注意力具有经济价值。平台利用推荐算法、通知、无限滚动和自动播放来维持用户的兴趣。情感化内容虽然能吸引注意力，但未必是最可靠或最有深度的。",
+            "hi_title": "ध्यान की अर्थव्यवस्था (अटेंशन इकॉनमी)",
+            "hi_text": "ध्यान का आर्थिक मूल्य होता है। उपयोगकर्ताओं की रुचि बनाए रखने के लिए प्लेटफॉर्म अनुशंसाओं, सूचनाओं (नोटिफिकेशन), अनंत स्क्रॉलिंग और ऑटोप्ले का उपयोग करते हैं। भावनात्मक सामग्री ध्यान आकर्षित कर सकती है, भले ही वह सबसे विश्वसनीय या गहन न हो।",
+            "fr_title": "L'économie de l'attention",
+            "fr_text": "L'attention a une valeur économique. Les plateformes utilisent des recommandations, des notifications, le défilement infini et la lecture automatique pour maintenir l'intérêt des utilisateurs. Les contenus émotionnels peuvent capter l'attention, bien qu'ils ne soient pas nécessairement les plus fiables ou les plus approfondis."
         },
         {
             "pt_title": "Redes sociais e adolescentes",
             "pt_text": "As redes podem oferecer amizade, apoio, criatividade e aprendizado. Os efeitos variam conforme idade, contexto, conteúdo, vulnerabilidades e forma de uso. O PDF destaca que ainda não há evidências suficientes para afirmar que redes sociais sejam seguramente adequadas a todos os jovens.",
             "en_title": "Social media and teenagers",
-            "en_text": "Social networks can offer friendship, support, creativity and learning. Effects vary with age, context, content, individual vulnerabilities and patterns of use. The source notes that evidence is not yet sufficient to conclude social media is safe for every young person."
+            "en_text": "Social networks can offer friendship, support, creativity and learning. Effects vary with age, context, content, individual vulnerabilities and patterns of use. The source notes that evidence is not yet sufficient to conclude social media is safe for every young person.",
+            "es_title": "Redes sociales y adolescentes",
+            "es_text": "Las redes pueden ofrecer amistad, apoyo, creatividad y aprendizaje. Los efectos varían según la edad, el contexto, el contenido, las vulnerabilidades y la forma de uso. La fuente destaca que aún no hay evidencias suficientes para afirmar que las redes sociales sean seguras para todos los jóvenes.",
+            "zh_title": "社交媒体与青少年",
+            "zh_text": "社交网络可以提供友谊、支持、创造力和学习机会。其影响因年龄、背景、内容、个人脆弱性和使用方式而异。资料指出，目前尚无足够证据表明社交媒体对所有年轻人都绝对安全。",
+            "hi_title": "सोशल मीडिया और किशोर",
+            "hi_text": "सोशल नेटवर्क दोस्ती, समर्थन, रचनात्मकता और सीखने के अवसर प्रदान कर सकते हैं। इसके प्रभाव उम्र, संदर्भ, सामग्री, कमजोरियों और उपयोग के तरीके के अनुसार अलग-अलग होते हैं। स्रोत इस बात पर प्रकाश डालता है कि यह कहने के लिए अभी तक पर्याप्त सबूत नहीं हैं कि सोशल मीडिया सभी युवाओं के लिए सुरक्षित रूप से उपयुक्त है।",
+            "fr_title": "Réseaux sociaux et adolescents",
+            "fr_text": "Les réseaux peuvent offrir amitié, soutien, créativité et apprentissage. Les effets varient selon l'âge, le contexte, le contenu, les vulnérabilités et le mode d'utilisation. La source souligne qu'il n'y a pas encore assez de preuves pour affirmer que les réseaux sociaux sont sûrs pour tous les jeunes."
         },
         {
             "pt_title": "Uso problemático",
             "pt_text": "Uso problemático não é apenas passar muitas horas online: envolve dificuldade de controlar o uso e consequências negativas. O texto cita pesquisa internacional de 2022 que encontrou sinais em cerca de 11% dos adolescentes estudados, ante 7% em 2018, e ressalta que associação não prova causalidade.",
             "en_title": "Problematic use",
-            "en_text": "Problematic use is not simply spending many hours online: it involves difficulty controlling use and negative consequences. The source cites a 2022 international study finding signs in about 11% of adolescents studied, up from 7% in 2018, and stresses that association does not prove causation."
+            "en_text": "Problematic use is not simply spending many hours online: it involves difficulty controlling use and negative consequences. The source cites a 2022 international study finding signs in about 11% of adolescents studied, up from 7% in 2018, and stresses that association does not prove causation.",
+            "es_title": "Uso problemático",
+            "es_text": "El uso problemático no es solo pasar muchas horas en línea: implica dificultad para controlar el uso y consecuencias negativas. El texto cita un estudio internacional de 2022 que encontró señales en alrededor del 11 % de los adolescentes estudiados, frente al 7 % en 2018, y subraya que la asociación no prueba causalidad.",
+            "zh_title": "问题性使用",
+            "zh_text": "问题性使用不仅仅是在线时间过长，还涉及难以控制使用行为以及由此带来的负面后果。文本引用了一项2022年的国际研究，发现约11%的受访青少年出现相关迹象（高于2018年的7%），并强调相关性并不等于因果关系。",
+            "hi_title": "समस्याग्रस्त उपयोग",
+            "hi_text": "समस्याग्रस्त उपयोग केवल ऑनलाइन कई घंटे बिताना नहीं है: इसमें उपयोग को नियंत्रित करने में कठिनाई और नकारात्मक परिणाम शामिल हैं। पाठ में 2022 के एक अंतरराष्ट्रीय अध्ययन का हवाला दिया गया है जिसमें अध्ययन किए गए लगभग 11% किशोरों में इसके संकेत पाए गए (जो 2018 में 7% थे), और इस बात पर जोर दिया गया है कि जुड़ाव (एसोसिएशन) कार्य-कारण (कॉजेशन) को साबित नहीं करता है।",
+            "fr_title": "Usage problématique",
+            "fr_text": "L'usage problématique ne consiste pas seulement à passer de nombreuses heures en ligne : il implique une difficulté à contrôler son utilisation et des conséquences négatives. Le texte cite une étude internationale de 2022 relevant des signes chez environ 11 % des adolescents étudiés, contre 7 % en 2018, et souligne que corrélation ne vaut pas causalité."
         },
         {
             "pt_title": "Comparação social",
             "pt_text": "Publicações costumam mostrar momentos escolhidos: conquistas, viagens e momentos felizes. Comparar a vida inteira com os melhores recortes de muitas pessoas é uma comparação desigual. Curtidas e seguidores também podem tornar a aprovação social mais quantificável.",
             "en_title": "Social comparison",
-            "en_text": "Posts often show selected moments—achievements, trips and happy occasions. Comparing one's whole life with the highlights of many others is unequal. Likes and follower counts can also make social approval feel measurable."
+            "en_text": "Posts often show selected moments—achievements, trips and happy occasions. Comparing one's whole life with the highlights of many others is unequal. Likes and follower counts can also make social approval feel measurable.",
+            "es_title": "Comparación social",
+            "es_text": "Las publicaciones suelen mostrar momentos seleccionados: logros, viajes y momentos felices. Comparar toda nuestra vida con los mejores fragmentos de muchas otras personas es una comparación desigual. Los 'me gusta' y los seguidores también pueden hacer que la aprobación social parezca más cuantificable.",
+            "zh_title": "社会比较",
+            "zh_text": "帖子通常展示的是经过筛选的时刻：成就、旅行和快乐瞬间。将自己的全部生活与许多人的高光时刻相比是一种不对等的比较。点赞数和粉丝数也会让社会认可变得更易量化。",
+            "hi_title": "सामाजिक तुलना",
+            "hi_text": "पोस्ट आमतौर पर चुनिंदा पलों को दिखाते हैं: उपलब्धियां, यात्राएं और खुशी के पल। अपने पूरे जीवन की तुलना कई लोगों के बेहतरीन पलों से करना एक असमान तुलना है। लाइक्स और फॉलोअर्स सामाजिक स्वीकृति को अधिक मापने योग्य भी बना सकते हैं।",
+            "fr_title": "Comparaison sociale",
+            "fr_text": "Les publications montrent souvent des moments choisis : réussites, voyages et instants heureux. Comparer sa vie entière aux meilleurs extraits de celle de nombreuses autres personnes est une comparaison inégale. Les mentions « J'aime » et les abonnés peuvent aussi rendre l'approbation sociale plus quantifiable."
         },
         {
             "pt_title": "Algoritmos e personalização",
             "pt_text": "Algoritmos selecionam o que aparece no feed com base em sinais de interesse. Isso ajuda a encontrar conteúdos relevantes, mas pode repetir perspectivas parecidas. Bolhas informacionais não dependem apenas dos algoritmos: escolhas dos usuários também influenciam o que veem.",
             "en_title": "Algorithms and personalization",
-            "en_text": "Algorithms select feed content using signals of interest. This can help people find relevant material, but may repeatedly show similar perspectives. Information bubbles are shaped not only by algorithms but also by users' choices."
+            "en_text": "Algorithms select feed content using signals of interest. This can help people find relevant material, but may repeatedly show similar perspectives. Information bubbles are shaped not only by algorithms but also by users' choices.",
+            "es_title": "Algoritmos y personalización",
+            "es_text": "Los algoritmos seleccionan lo que aparece en el feed basándose en señales de interés. Esto ayuda a encontrar contenidos relevantes, pero puede repetir perspectivas similares. Las burbujas informativas no dependen solo de los algoritmos: las elecciones de los usuarios también influyen en lo que ven.",
+            "zh_title": "算法与个性化",
+            "zh_text": "算法根据兴趣信号筛选信息流中的内容。这有助于人们找到相关内容，但也可能导致相似观点的重复出现。信息茧房不仅取决于算法，用户的选择同样会影响他们看到的内容。",
+            "hi_title": "एल्गोरिदम और वैयक्तिकरण",
+            "hi_text": "एल्गोरिदम रुचि के संकेतों के आधार पर तय करते हैं कि फ़ीड में क्या दिखाई देगा। इससे प्रासंगिक सामग्री खोजने में मदद मिलती है, लेकिन यह समान दृष्टिकोणों को दोहरा सकता है। सूचना के बुलबुले (इन्फॉर्मेशन बबल्स) केवल एल्गोरिदम पर निर्भर नहीं करते हैं: उपयोगकर्ताओं की पसंद भी इस बात को प्रभावित करती है कि वे क्या देखते हैं।",
+            "fr_title": "Algorithmes et personnalisation",
+            "fr_text": "Les algorithmes sélectionnent ce qui apparaît dans le fil d'actualité en fonction des signes d'intérêt. Cela aide à trouver des contenus pertinents, mais peut répéter des perspectives similaires. Les bulles informationnelles ne dépendent pas uniquement des algorithmes : les choix des utilisateurs influencent aussi ce qu'ils voient."
         },
         {
             "pt_title": "Visibilidade não é maioria",
             "pt_text": "Uma pequena parcela muito ativa pode publicar com frequência e receber grande atenção. Quem observa apenas a rede pode imaginar que essas opiniões representam toda a sociedade. O conteúdo mais visível nem sempre é o mais comum.",
             "en_title": "Visibility is not the majority",
-            "en_text": "A small, highly active group can post often and receive substantial attention. Someone observing only social media may think those views represent everyone. The most visible content is not always the most common."
+            "en_text": "A small, highly active group can post often and receive substantial attention. Someone observing only social media may think those views represent everyone. The most visible content is not always the most common.",
+            "es_title": "Visibilidad no es mayoría",
+            "es_text": "Una pequeña porción muy activa puede publicar con frecuencia y recibir gran atención. Quien observa solo la red puede imaginar que esas opiniones representan a toda la sociedad. El contenido más visible no siempre es el más común.",
+            "zh_title": "高可见度不代表多数人",
+            "zh_text": "一小部分高度活跃的群体可能会频繁发帖并获得大量关注。只观察网络的人可能会误以为这些观点代表了整个社会。最显眼的内容并不总是最普遍的。",
+            "hi_title": "दृश्यता बहुमत नहीं है",
+            "hi_text": "एक छोटा, अत्यधिक सक्रिय वर्ग बार-बार पोस्ट कर सकता है और अत्यधिक ध्यान आकर्षित कर सकता है। जो लोग केवल सोशल मीडिया को देखते हैं, वे यह मान सकते हैं कि ये विचार पूरे समाज का प्रतिनिधित्व करते हैं। सबसे अधिक दिखाई देने वाली सामग्री हमेशा सबसे आम नहीं होती है।",
+            "fr_title": "La visibilité n'est pas la majorité",
+            "fr_text": "Une petite minorité très active peut publier fréquemment et recevoir une grande attention. Celui qui n'observe que les réseaux peut imaginer que ces opinions représentent toute la société. Le contenu le plus visible n'est pas toujours le plus répandu."
         },
         {
             "pt_title": "Polarização política",
             "pt_text": "Conflitos políticos existiam antes das redes. As plataformas podem mudar sua velocidade e visibilidade, mas posições políticas também dependem de fatores históricos, econômicos, familiares, culturais e sociais. Explicações simples sobre algoritmos não dão conta de toda a complexidade.",
             "en_title": "Political polarization",
-            "en_text": "Political conflict predates social media. Platforms can change its speed and visibility, but political views are also shaped by historical, economic, family, cultural and social factors. Simple algorithm-only explanations miss this complexity."
+            "en_text": "Political conflict predates social media. Platforms can change its speed and visibility, but political views are also shaped by historical, economic, family, cultural and social factors. Simple algorithm-only explanations miss this complexity.",
+            "es_title": "Polarización política",
+            "es_text": "Los conflictos políticos existían antes de las redes. Las plataformas pueden cambiar su velocidad y visibilidad, pero las posturas políticas también dependen de factores históricos, económicos, familiares, culturales y sociales. Las explicaciones simples sobre algoritmos no abarcan toda esta complejidad.",
+            "zh_title": "政治极化",
+            "zh_text": "政治冲突在社交媒体出现之前就已存在。平台可以改变冲突传播的速度和可见度，但政治立场也取决于历史、经济、家庭、文化和社会因素。仅归咎于算法的简单解释无法涵盖其全部复杂性。",
+            "hi_title": "राजनीतिक ध्रुवीकरण",
+            "hi_text": "राजनीतिक संघर्ष सोशल मीडिया से पहले भी मौजूद थे। प्लेटफॉर्म इसकी गति और दृश्यता को बदल सकते हैं, लेकिन राजनीतिक दृष्टिकोण ऐतिहासिक, आर्थिक, पारिवारिक, सांस्कृतिक और सामाजिक कारकों पर भी निर्भर करते हैं। एल्गोरिदम के बारे में सरल व्याख्याएं इस पूरी जटिलता को नहीं समझा पाती हैं।",
+            "fr_title": "Polarisation politique",
+            "fr_text": "Les conflits politiques existaient avant les réseaux. Les plateformes peuvent modifier leur vitesse et leur visibilité, mais les positions politiques dépendent aussi de facteurs historiques, économiques, familiaux, culturels et sociaux. Les explications simplistes liées aux algorithmes ne rendent pas compte de toute cette complexité."
         },
         {
             "pt_title": "Desinformação e escala",
             "pt_text": "Rumores e propaganda são antigos; a mudança está na escala e na facilidade de compartilhar. O PDF também alerta que a exposição não é igual para todos: conteúdos falsos e problemáticos podem se concentrar em certos grupos.",
             "en_title": "Misinformation at scale",
-            "en_text": "Rumors and propaganda are old; what has changed is the scale and ease of sharing. The source also cautions that exposure is uneven: false and problematic content may be concentrated among particular groups."
+            "en_text": "Rumors and propaganda are old; what has changed is the scale and ease of sharing. The source also cautions that exposure is uneven: false and problematic content may be concentrated among particular groups.",
+            "es_title": "Desinformación y escala",
+            "es_text": "Los rumores y la propaganda son antiguos; el cambio está en la escala y la facilidad para compartir. La fuente también advierte que la exposición no es igual para todos: los contenidos falsos y problemáticos pueden concentrarse en ciertos grupos.",
+            "zh_title": "虚假信息与传播规模",
+            "zh_text": "谣言和宣传由来已久；改变的是传播的规模和分享的便利性。资料还警示，人们接触虚假信息的程度并不均等：虚假和有问题的內容可能会集中出现在特定群体中。",
+            "hi_title": "गलत सूचना और उसका पैमाना",
+            "hi_text": "अफवाहें और दुष्प्रचार पुराने हैं; बदलाव इसके पैमाने और साझा करने की आसानी में आया है। स्रोत यह भी चेतावनी देता है कि इसका प्रभाव सभी पर समान नहीं है: झूठी और समस्याग्रस्त सामग्री कुछ विशेष समूहों में केंद्रित हो सकती है।",
+            "fr_title": "Désinformation et échelle",
+            "fr_text": "Les rumeurs et la propagande sont anciennes ; ce qui a changé, c'est l'échelle et la facilité de partage. La source avertit également que l'exposition n'est pas égale pour tous : les contenus faux et problématiques peuvent se concentrer dans certains groupes."
         },
         {
             "pt_title": "IA generativa",
             "pt_text": "A IA pode criar textos, imagens, áudios e vídeos rapidamente, com usos positivos em educação, ciência, acessibilidade e saúde. Quando usada para enganar, pode facilitar a produção de muitas versões de uma mensagem e adaptá-las a diferentes públicos.",
             "en_title": "Generative AI",
-            "en_text": "AI can quickly create text, images, audio and video, with positive uses in education, science, accessibility and health. When used deceptively, it can make it easier to produce many versions of a message and adapt them to different audiences."
+            "en_text": "AI can quickly create text, images, audio and video, with positive uses in education, science, accessibility and health. When used deceptively, it can make it easier to produce many versions of a message and adapt them to different audiences.",
+            "es_title": "IA generativa",
+            "es_text": "La IA puede crear textos, imágenes, audios y videos rápidamente, con usos positivos en educación, ciencia, accesibilidad y salud. Cuando se usa para engañar, puede facilitar la producción de muchas versiones de un mensaje y adaptarlas a diferentes públicos.",
+            "zh_title": "生成式人工智能",
+            "zh_text": "人工智能可以快速生成文本、图像、音频和视频，在教育、科学、无障碍和医疗领域具有积极用途。但当被用于欺骗时，它可以轻松生成同一信息的多个版本，并针对不同受众进行定制。",
+            "hi_title": "जनरेटिव एआई (AI)",
+            "hi_text": "एआई तेजी से टेक्स्ट, चित्र, ऑडियो और वीडियो बना सकता है, जिसका शिक्षा, विज्ञान, सुगम्यता और स्वास्थ्य में सकारात्मक उपयोग होता है। जब इसका उपयोग धोखा देने के लिए किया जाता है, तो यह एक संदेश के कई संस्करण तैयार करने और उन्हें विभिन्न दर्शकों के अनुकूल बनाने में आसानी पैदा कर सकता है।",
+            "fr_title": "IA générative",
+            "fr_text": "L'IA peut créer rapidement des textes, des images, des sons et des vidéos, avec des usages positifs dans l'éducation, la science, l'accessibilité et la santé. Lorsqu'elle est utilisée pour tromper, elle peut faciliter la production de nombreuses versions d'un message et les adapter à différents publics."
         },
         {
             "pt_title": "Deepfakes e autenticidade",
             "pt_text": "Imagens, vídeos e áudios podem ser gerados ou alterados para representar algo que não aconteceu. Além de levar alguém a acreditar em uma falsidade, isso pode fazer com que conteúdos verdadeiros sejam injustamente chamados de artificiais. Procedência e contexto tornam-se essenciais.",
             "en_title": "Deepfakes and authenticity",
-            "en_text": "Images, videos and audio can be generated or altered to depict events that never happened. Besides making people believe falsehoods, this can lead true material to be wrongly dismissed as artificial. Provenance and context become essential."
+            "en_text": "Images, videos and audio can be generated or altered to depict events that never happened. Besides making people believe falsehoods, this can lead true material to be wrongly dismissed as artificial. Provenance and context become essential.",
+            "es_title": "Deepfakes y autenticidad",
+            "es_text": "Las imágenes, los videos y los audios pueden generarse o alterarse para representar algo que no sucedió. Además de llevar a alguien a creer en una falsedad, esto puede hacer que contenidos verdaderos sean injustamente tachados de artificiales. La procedencia y el contexto se vuelven esenciales.",
+            "zh_title": "深度伪造与真实性",
+            "zh_text": "图像、视频和音频可以被生成或篡改，以展现从未发生过的事情。除了诱导人们相信虚假信息外，这还可能导致真实内容被错误地当作人工合成物。来源和背景信息因此变得至关重要。",
+            "hi_title": "डीपफेक और प्रामाणिकता",
+            "hi_text": "ऐसी घटनाओं को दर्शाने के लिए चित्र, वीडियो और ऑडियो बनाए या बदले जा सकते हैं जो कभी घटित ही नहीं हुईं। किसी को झूठ पर विश्वास दिलाने के अलावा, इसके कारण सच्ची सामग्री को भी गलत तरीके से कृत्रिम कहा जा सकता है। ऐसे में स्रोत और संदर्भ आवश्यक हो जाते हैं।",
+            "fr_title": "Deepfakes et authenticité",
+            "fr_text": "Des images, vidéos et enregistrements audio peuvent être générés ou modifiés pour représenter quelque chose qui n'a pas eu lieu. En plus d'amener à croire à un mensonge, cela peut faire en sorte que des contenus authentiques soient injustement qualifiés d'artificiels. La provenance et le contexte deviennent essentiels."
         },
         {
             "pt_title": "IA e persuasão",
             "pt_text": "Sistemas de linguagem podem adaptar argumentos a informações sobre uma pessoa. O estudo citado no PDF indica capacidade persuasiva em condições experimentais específicas, não controle das pessoas. Personalização pode apoiar educação, mas também pode ser usada para manipulação.",
             "en_title": "AI and persuasion",
-            "en_text": "Language systems can adapt arguments to information about a person. The study cited in the source shows persuasive ability under specific experimental conditions—not control over people. Personalization can support education but can also be used to manipulate."
+            "en_text": "Language systems can adapt arguments to information about a person. The study cited in the source shows persuasive ability under specific experimental conditions—not control over people. Personalization can support education but can also be used to manipulate.",
+            "es_title": "IA y persuasión",
+            "es_text": "Los sistemas de lenguaje pueden adaptar argumentos a la información sobre una persona. El estudio citado en la fuente indica capacidad persuasiva en condiciones experimentales específicas, no control sobre las personas. La personalización puede apoyar la educación, pero también usarse para manipular.",
+            "zh_title": "人工智能与说服力",
+            "zh_text": "语言系统可以根据个人信息调整论点。资料引用的研究表明，AI在特定实验条件下具有说服能力，但并非能控制人类。个性化定制既可以辅助教育，也可能被用于操纵。",
+            "hi_title": "एआई और अनुनय (पर्सुएशन)",
+            "hi_text": "भाषा प्रणालियां किसी व्यक्ति के बारे में जानकारी के अनुसार तर्कों को ढाल सकती हैं। स्रोत में उद्धृत अध्ययन विशिष्ट प्रयोगात्मक स्थितियों में प्रेरक क्षमता को दर्शाता है, न कि लोगों पर नियंत्रण को। वैयक्तिकरण शिक्षा का समर्थन कर सकता है, लेकिन इसका उपयोग हेरफेर के लिए भी किया जा सकता है।",
+            "fr_title": "IA et persuasion",
+            "fr_text": "Les systèmes de langage peuvent adapter des arguments aux informations concernant une personne. L'étude citée dans la source indique une capacité de persuasion dans des conditions expérimentales spécifiques, et non un contrôle sur les individus. La personnalisation peut soutenir l'éducation, mais peut aussi servir à la manipulation."
         },
         {
             "pt_title": "Quatro fatores da IA",
             "pt_text": "O texto destaca velocidade, escala, realismo e personalização. A IA não inventou mentira ou propaganda; pode torná-las mais rápidas, baratas, convincentes e fáceis de produzir em grande quantidade.",
             "en_title": "Four AI factors",
-            "en_text": "The source highlights speed, scale, realism and personalization. AI did not invent lies or propaganda; it can make them faster, cheaper, more convincing and easier to produce at scale."
+            "en_text": "The source highlights speed, scale, realism and personalization. AI did not invent lies or propaganda; it can make them faster, cheaper, more convincing and easier to produce at scale.",
+            "es_title": "Cuatro factores de la IA",
+            "es_text": "El texto destaca velocidad, escala, realismo y personalización. La IA no inventó la mentira ni la propaganda; puede hacerlas más rápidas, baratas, convincentes y fáciles de producir en gran cantidad.",
+            "zh_title": "人工智能的四个要素",
+            "zh_text": "文本强调了速度、规模、逼真度和个性化。人工智能并没有发明谎言或宣传，但它能让这些内容制作得更快、更廉价、更具说服力且更易于大规模生产。",
+            "hi_title": "एआई के चार कारक",
+            "hi_text": "पाठ में गति, पैमाने, यथार्थवाद और वैयक्तिकरण पर प्रकाश डाला गया है। एआई ने झूठ या दुष्प्रचार का आविष्कार नहीं किया है; यह उन्हें तेज, सस्ता, अधिक विश्वसनीय और बड़ी मात्रा में बनाना आसान बना सकता है।",
+            "fr_title": "Quatre facteurs de l'IA",
+            "fr_text": "Le texte met en avant la vitesse, l'échelle, le réalisme et la personnalisation. L'IA n'a pas inventé le mensonge ou la propagande ; elle peut les rendre plus rapides, moins coûteux, plus convaincants et plus faciles à produire en grande quantité."
         },
         {
             "pt_title": "Por que a ciência parece menos viral",
             "pt_text": "A ciência envolve observação, hipóteses, análise, revisão, reprodução e discussão. Pesquisadores precisam comunicar limites e incertezas. Respostas absolutas e simples podem parecer mais convincentes nas redes, mesmo quando não têm evidências sólidas.",
             "en_title": "Why science may seem less viral",
-            "en_text": "Science involves observation, hypotheses, analysis, review, replication and discussion. Researchers must communicate limits and uncertainty. Simple, absolute claims can seem more convincing online even when they lack strong evidence."
+            "en_text": "Science involves observation, hypotheses, analysis, review, replication and discussion. Researchers must communicate limits and uncertainty. Simple, absolute claims can seem more convincing online even when they lack strong evidence.",
+            "es_title": "Por qué la ciencia parece menos viral",
+            "es_text": "La ciencia implica observación, hipótesis, análisis, revisión, reproducción y discusión. Los investigadores deben comunicar límites e incertidumbres. Las respuestas absolutas y simples pueden parecer más convincentes en las redes, incluso cuando carecen de evidencias sólidas.",
+            "zh_title": "为什么科学内容似乎较难走红",
+            "zh_text": "科学涉及观察、假设、分析、审查、复现和讨论。研究人员必须说明研究的局限性和不确定性。在网络上，简单绝对的答案往往显得更有说服力，即便它们缺乏确凿的证据。",
+            "hi_title": "विज्ञान कम वायरल क्यों लगता है",
+            "hi_text": "विज्ञान में अवलोकन, परिकल्पना, विश्लेषण, समीक्षा, पुनरुत्पादन और चर्चा शामिल होती है। शोधकर्ताओं को सीमाओं और अनिश्चितताओं के बारे में बताना पड़ता है। सोशल मीडिया पर पूर्ण और सरल उत्तर अधिक विश्वसनीय लग सकते हैं, भले ही उनके पास ठोस सबूत न हों।",
+            "fr_title": "Pourquoi la science semble moins virale",
+            "fr_text": "La science implique l'observation, les hypothèses, l'analyse, la révision, la reproduction et la discussion. Les chercheurs doivent communiquer les limites et les incertitudes. Des réponses absolues et simples peuvent sembler plus convaincantes sur les réseaux, même lorsqu'elles manquent de preuves solides."
         },
         {
             "pt_title": "Opinião e evidência",
             "pt_text": "Experiências pessoais podem ser verdadeiras e importantes, mas não demonstram sozinhas que algo causou determinado resultado nem representam toda a população. Pesquisas sistemáticas com comparação e controle de variáveis ajudam a avaliar essas perguntas.",
             "en_title": "Opinion and evidence",
-            "en_text": "Personal experiences can be real and important, but alone they cannot prove causation or represent an entire population. Systematic research with comparisons and control of variables helps evaluate such questions."
+            "en_text": "Personal experiences can be real and important, but alone they cannot prove causation or represent an entire population. Systematic research with comparisons and control of variables helps evaluate such questions.",
+            "es_title": "Opinión y evidencia",
+            "es_text": "Las experiencias personales pueden ser verdaderas e importantes, pero por sí solas no demuestran que algo causó determinado resultado ni representan a toda la población. Las investigaciones sistemáticas con comparación y control de variables ayudan a evaluar estas cuestiones.",
+            "zh_title": "观点与证据",
+            "zh_text": "个人经历可能是真实且重要的，但仅凭个人经历无法证明因果关系，也不能代表整个人群。带有对照组和变量控制的系统性研究才有助于评估这些问题。",
+            "hi_title": "राय और सबूत",
+            "hi_text": "व्यक्तिगत अनुभव सच्चे और महत्वपूर्ण हो सकते हैं, लेकिन वे अकेले यह साबित नहीं करते कि किसी चीज़ के कारण कोई विशेष परिणाम हुआ है, और न ही वे पूरी आबादी का प्रतिनिधित्व करते हैं। तुलना और चरों (वेरिएबल्स) के नियंत्रण के साथ व्यवस्थित शोध इन प्रश्नों का मूल्यांकन करने में मदद करते हैं।",
+            "fr_title": "Opinion et preuve",
+            "fr_text": "Les expériences personnelles peuvent être vraies et importantes, mais elles ne démontrent pas à elles seules qu'un élément a causé un résultat donné ni ne représentent toute la population. Des recherches systématiques avec comparaison et contrôle des variables aident à évaluer ces questions."
         },
         {
             "pt_title": "Por que as ciências sociais importam",
             "pt_text": "Para entender por que uma informação viraliza, diferentes áreas contribuem: computação estuda sistemas, psicologia analisa comportamentos, sociologia observa grupos, economia investiga incentivos, comunicação examina mensagens e ciência política estuda poder e instituições.",
             "en_title": "Why social sciences matter",
-            "en_text": "To understand why information goes viral, different fields contribute: computing studies systems, psychology examines behavior, sociology looks at groups, economics studies incentives, communication analyzes messages and political science studies power and institutions."
+            "en_text": "To understand why information goes viral, different fields contribute: computing studies systems, psychology examines behavior, sociology looks at groups, economics studies incentives, communication analyzes messages and political science studies power and institutions.",
+            "es_title": "Por qué importan las ciencias sociales",
+            "es_text": "Para entender por qué una información se vuelve viral, contribuyen diferentes áreas: la computación estudia sistemas, la psicología analiza comportamientos, la sociología observa grupos, la economía investiga incentivos, la comunicación examina mensajes y la ciencia política estudia el poder y las instituciones.",
+            "zh_title": "为什么社会科学很重要",
+            "zh_text": "要理解信息为何会病毒式传播，需要不同学科的共同贡献：计算机科学研究生系统，心理学分析行为，社会学观察群体，经济学研究激励机制，传播学剖析信息，而政治学则研究权力与制度。",
+            "hi_title": "सामाजिक विज्ञान क्यों मायने रखता है",
+            "hi_text": "कोई जानकारी वायरल क्यों होती है, यह समझने के लिए विभिन्न क्षेत्र योगदान देते हैं: कंप्यूटर विज्ञान प्रणालियों का अध्ययन करता है, मनोविज्ञान व्यवहार का विश्लेषण करता है, समाजशास्त्र समूहों का निरीक्षण करता है, अर्थशास्त्र प्रोत्साहनों की जांच करता है, संचार संदेशों की पड़ताल करता है और राजनीति विज्ञान शक्ति और संस्थाओं का अध्ययन करता है।",
+            "fr_title": "Pourquoi les sciences sociales comptent",
+            "fr_text": "Pour comprendre pourquoi une information devient virale, différents domaines contribuent : l'informatique étudie les systèmes, la psychologie analyse les comportements, la sociologie observe les groupes, l'économie examine les incitations, la communication analyse les messages et la science politique étudie le pouvoir et les institutions."
         },
         {
             "pt_title": "A importância da sociologia",
             "pt_text": "Comportamentos individuais acontecem dentro de estruturas sociais. Classe, educação, família, cultura, desigualdade, instituições, comunidades, mídia e relações de poder ajudam a compreender padrões coletivos. Comunidades digitais também constroem identidade e pertencimento.",
             "en_title": "The importance of sociology",
-            "en_text": "Individual behavior occurs within social structures. Class, education, family, culture, inequality, institutions, communities, media and power relations help explain collective patterns. Digital communities also shape identity and belonging."
+            "en_text": "Individual behavior occurs within social structures. Class, education, family, culture, inequality, institutions, communities, media and power relations help explain collective patterns. Digital communities also shape identity and belonging.",
+            "es_title": "La importancia de la sociología",
+            "es_text": "Los comportamientos individuales ocurren dentro de estructuras sociales. La clase, la educación, la familia, la cultura, la desigualdad, las instituciones, las comunidades, los medios y las relaciones de poder ayudan a comprender patrones colectivos. Las comunidades digitales también construyen identidad y pertenencia.",
+            "zh_title": "社会学的重要性",
+            "zh_text": "个体行为发生在社会结构之中。阶级、教育、家庭、文化、不平等、制度、社区、媒体和权力关系都有助于理解集体行为模式。数字社区同样在塑造身份认同感和归属感。",
+            "hi_title": "समाजशास्त्र का महत्व",
+            "hi_text": "व्यक्तिगत व्यवहार सामाजिक संरचनाओं के भीतर होता है। वर्ग, शिक्षा, परिवार, संस्कृति, असमानता, संस्थाएं, समुदाय, मीडिया और शक्ति संबंध सामूहिक पैटर्न को समझने में मदद करते हैं। डिजिटल समुदाय भी पहचान और अपनेपन का निर्माण करते हैं।",
+            "fr_title": "L'importance de la sociologie",
+            "fr_text": "Les comportements individuels s'inscrivent dans des structures sociales. La classe, l'éducation, la famille, la culture, les inégalités, les institutions, les communautés, les médias et les rapports de pouvoir aident à comprendre les schémas collectifs. Les communautés numériques construisent également l'identité et l'appartenance."
         },
         {
             "pt_title": "A importância da ciência política",
             "pt_text": "A ciência política estuda poder, instituições, governos, opinião pública, políticas e participação. Quando temas complexos são reduzidos a slogans, custos, consequências e diferenças entre grupos podem desaparecer do debate.",
             "en_title": "The importance of political science",
-            "en_text": "Political science studies power, institutions, governments, public opinion, policy and participation. When complex issues are reduced to slogans, costs, consequences and differences between groups can disappear from debate."
+            "en_text": "Political science studies power, institutions, governments, public opinion, policy and participation. When complex issues are reduced to slogans, costs, consequences and differences between groups can disappear from debate.",
+            "es_title": "La importancia de la ciencia política",
+            "es_text": "La ciencia política estudia el poder, las instituciones, los gobiernos, la opinión pública, las políticas y la participación. Cuando los temas complejos se reducen a eslóganes, los costos, las consecuencias y las diferencias entre grupos pueden desaparecer del debate.",
+            "zh_title": "政治学的重要性",
+            "zh_text": "政治学研究权力、制度、政府、舆论、政策和政治参与。当复杂议题被简化为口号时，成本、后果以及不同群体之间的差异就可能从公共讨论中消失。",
+            "hi_title": "राजनीति विज्ञान का महत्व",
+            "hi_text": "राजनीति विज्ञान शक्ति, संस्थाओं, सरकारों, जनमत, नीतियों और भागीदारी का अध्ययन करता है। जब जटिल विषयों को नारों तक सीमित कर दिया जाता है, तो लागत, परिणाम और समूहों के बीच के अंतर बहस से गायब हो सकते हैं।",
+            "fr_title": "L'importance de la science politique",
+            "fr_text": "La science politique étudie le pouvoir, les institutions, les gouvernements, l'opinion publique, les politiques et la participation. Lorsque des sujets complexes sont réduits à des slogans, les coûts, les conséquences et les différences entre les groupes peuvent disparaître du débat."
         },
         {
             "pt_title": "Ciência, política e democracia",
             "pt_text": "A ciência pode ajudar a responder perguntas factuais sobre políticas públicas, custos e resultados. Ela não determina valores ou em quem votar. Ciência e democracia têm funções diferentes e complementares: produzir conhecimento e decidir coletivamente o que fazer com ele.",
             "en_title": "Science, politics and democracy",
-            "en_text": "Science can help answer factual questions about public policy, costs and outcomes. It does not determine values or whom to vote for. Science and democracy have different but complementary roles: producing knowledge and collectively deciding what to do with it."
+            "en_text": "Science can help answer factual questions about public policy, costs and outcomes. It does not determine values or whom to vote for. Science and democracy have different but complementary roles: producing knowledge and collectively deciding what to do with it.",
+            "es_title": "Ciencia, política y democracia",
+            "es_text": "La ciencia puede ayudar a responder preguntas fácticas sobre políticas públicas, costos y resultados. No determina valores ni por quién votar. La ciencia y la democracia tienen funciones diferentes y complementarias: producir conocimiento y decidir colectivamente qué hacer con él.",
+            "zh_title": "科学、政治与民主",
+            "zh_text": "科学有助于回答有关公共政策、成本和结果的事实性问题，但它不能决定价值观或投票给谁。科学与民主具有不同但互补的功能：前者负责生产知识，后者负责集体决定如何运用这些知识。",
+            "hi_title": "विज्ञान, राजनीति और लोकतंत्र",
+            "hi_text": "विज्ञान सार्वजनिक नीतियों, लागतों और परिणामों के बारे में तथ्यात्मक प्रश्नों का उत्तर देने में मदद कर सकता है। यह मूल्यों या किसे वोट देना है, यह निर्धारित नहीं करता है। विज्ञान और लोकतंत्र के अलग-अलग लेकिन पूरक कार्य हैं: ज्ञान का उत्पादन करना और सामूहिक रूप से यह तय करना कि इसके साथ क्या करना है।",
+            "fr_title": "Science, politique et démocratie",
+            "fr_text": "La science peut aider à répondre à des questions factuelles sur les politiques publiques, les coûts et les résultats. Elle ne détermine pas les valeurs ni pour qui voter. La science et la démocratie ont des rôles différents et complémentaires : produire des connaissances et décider collectivement quoi en faire."
         },
         {
             "pt_title": "O conhecimento científico está sendo ignorado?",
             "pt_text": "O PDF recomenda cuidado com essa afirmação. Dados citados mostram que muitas pessoas buscam ciência em plataformas digitais e, ao mesmo tempo, encontram informações que parecem falsas. As redes são tanto canais de divulgação quanto ambientes de disputa por credibilidade.",
             "en_title": "Is scientific knowledge being ignored?",
-            "en_text": "The source advises caution with this claim. Data cited show that many people seek science on digital platforms while also encountering information they believe is false. Social networks are both channels for science communication and spaces where credibility is contested."
+            "en_text": "The source advises caution with this claim. Data cited show that many people seek science on digital platforms while also encountering information they believe is false. Social networks are both channels for science communication and spaces where credibility is contested.",
+            "es_title": "¿Se está ignorando el conocimiento científico?",
+            "es_text": "La fuente recomienda cautela con esta afirmación. Los datos citados muestran que muchas personas buscan ciencia en plataformas digitales y, al mismo tiempo, encuentran información que parece falsa. Las redes son tanto canales de divulgación como entornos de disputa por la credibilidad.",
+            "zh_title": "科学知识正在被忽视吗？",
+            "zh_text": "资料建议对这一说法保持谨慎。引用数据显示，许多人在数字平台上寻找科学知识，同时也会遇到看似虚假的信息。社交网络既是科普传播的渠道，也是争夺公信力的场域。",
+            "hi_title": "क्या वैज्ञानिक ज्ञान की अनदेखी की जा रही है?",
+            "hi_text": "स्रोत इस दावे के प्रति सावधानी बरतने की सलाह देता है। उद्धृत आंकड़े दर्शाते हैं कि कई लोग डिजिटल प्लेटफॉर्म पर विज्ञान की तलाश करते हैं और साथ ही ऐसी जानकारी का भी सामना करते हैं जो झूठी लगती है। सोशल नेटवर्क विज्ञान के प्रसार के माध्यम और विश्वसनीयता के लिए प्रतिस्पर्धा के क्षेत्र दोनों हैं।",
+            "fr_title": "Les connaissances scientifiques sont-elles ignorées ?",
+            "fr_text": "La source recommande la prudence face à cette affirmation. Les données citées montrent que de nombreuses personnes recherchent la science sur les plateformes numériques tout en rencontrant des informations qui semblent fausses. Les réseaux sont à la fois des canaux de vulgarisation et des espaces de lutte pour la crédibilité."
         },
         {
             "pt_title": "Identidade e crenças",
             "pt_text": "Crenças se relacionam a família, cultura, experiências, valores e grupos. Quando uma informação contradiz a identidade de alguém, aceitá-la pode ser difícil. A pergunta sobre verdade pode ser substituída pela pergunta sobre o que o grupo acredita.",
             "en_title": "Identity and beliefs",
-            "en_text": "Beliefs are connected to family, culture, experience, values and groups. When information conflicts with someone's identity, accepting it can be difficult. The question of truth may be replaced by what one's group believes."
+            "en_text": "Beliefs are connected to family, culture, experience, values and groups. When information conflicts with someone's identity, accepting it can be difficult. The question of truth may be replaced by what one's group believes.",
+            "es_title": "Identidad y creencias",
+            "es_text": "Las creencias se relacionan con la familia, la cultura, las experiencias, los valores y los grupos. Cuando una información contradice la identidad de alguien, aceptarla puede ser difícil. La pregunta sobre la verdad puede ser reemplazada por la pregunta sobre lo que cree el grupo.",
+            "zh_title": "身份认同与信念",
+            "zh_text": "信念与家庭、文化、经历、价值观和所属群体密切相关。当某条信息与个人的身份认同相冲突时，接受它就会变得很困难。“什么是真相”的问题可能会被“我的群体相信什么”所取代。",
+            "hi_title": "पहचान और विश्वास",
+            "hi_text": "विश्वास परिवार, संस्कृति, अनुभवों, मूल्यों और समूहों से जुड़े होते हैं। जब कोई जानकारी किसी की पहचान के विपरीत होती है, तो उसे स्वीकार करना कठिन हो सकता है। सच्चाई के बारे में सवाल की जगह यह सवाल ले सकता है कि समूह क्या मानता है।",
+            "fr_title": "Identité et croyances",
+            "fr_text": "Les croyances sont liées à la famille, à la culture, aux expériences, aux valeurs et aux groupes. Lorsqu'une information contredit l'identité d'une personne, il peut être difficile de l'accepter. La question de la vérité peut être remplacée par celle de ce que croit le groupe."
         },
         {
             "pt_title": "Pensamento crítico",
             "pt_text": "Pensar criticamente não é desconfiar de tudo nem acreditar automaticamente em autoridades. É avaliar evidências: quem publicou, quais fontes existem, se outros estudos confirmam, se há consenso, se correlação foi confundida com causa e se imagens têm origem verificável.",
             "en_title": "Critical thinking",
-            "en_text": "Critical thinking is neither distrust of everything nor automatic belief in authorities. It means evaluating evidence: who published it, which sources exist, whether other studies confirm it, whether correlation is confused with cause and whether images have verifiable origins."
+            "en_text": "Critical thinking is neither distrust of everything nor automatic belief in authorities. It means evaluating evidence: who published it, which sources exist, whether other studies confirm it, whether correlation is confused with cause and whether images have verifiable origins.",
+            "es_title": "Pensamiento crítico",
+            "es_text": "Pensar críticamente no es desconfiar de todo ni creer automáticamente en las autoridades. Es evaluar evidencias: quién publicó, qué fuentes existen, si otros estudios lo confirman, si se confundió correlación con causa y si las imágenes tienen un origen verificable.",
+            "zh_title": "批判性思维",
+            "zh_text": "批判性思维既不是怀疑一切，也不是盲从权威，而是评估证据：由谁发布、有哪些信息来源、是否有其他研究证实、是否达成共识、是否混淆了相关性与因果关系，以及图像是否具有可核实的来源。",
+            "hi_title": "आलोचनात्मक सोच (क्रिटिकल थिंकिंग)",
+            "hi_text": "आलोचनात्मक सोच का अर्थ हर चीज़ पर संदेह करना या अधिकारियों पर आँख मूंदकर विश्वास करना नहीं है। इसका अर्थ सबूतों का मूल्यांकन करना है: इसे किसने प्रकाशित किया, कौन से स्रोत मौजूद हैं, क्या अन्य अध्ययन इसकी पुष्टि करते हैं, क्या आम सहमति है, क्या सहसंबंध (कोरिलेशन) को कारण मान लिया गया है और क्या चित्रों का स्रोत सत्यापित करने योग्य है।",
+            "fr_title": "Esprit critique",
+            "fr_text": "Avoir l'esprit critique, ce n'est ni se méfier de tout ni croire automatiquement les autorités. C'est évaluer les preuves : qui a publié, quelles sources existent, si d'autres études le confirment, s'il y a consensus, si la corrélation a été confondue avec la causalité et si les images ont une origine vérifiable."
         },
         {
             "pt_title": "A ciência também pode errar",
             "pt_text": "Pesquisadores podem cometer erros, estudos podem não ser reproduzidos e novas evidências podem mudar conclusões. A revisão é uma característica do método científico. Ceticismo científico pergunta quais evidências sustentam uma conclusão; rejeição automática decide não aceitar evidências.",
             "en_title": "Science can also be wrong",
-            "en_text": "Researchers can make mistakes, studies may not replicate and new evidence can change conclusions. Revision is part of the scientific method. Scientific skepticism asks what evidence supports a claim; automatic rejection refuses evidence in advance."
+            "en_text": "Researchers can make mistakes, studies may not replicate and new evidence can change conclusions. Revision is part of the scientific method. Scientific skepticism asks what evidence supports a claim; automatic rejection refuses evidence in advance.",
+            "es_title": "La ciencia también puede equivocarse",
+            "es_text": "Los investigadores pueden cometer errores, los estudios pueden no reproducirse y nuevas evidencias pueden cambiar las conclusiones. La revisión es una característica del método científico. El escepticismo científico pregunta qué evidencias sustentan una conclusión; el rechazo automático decide no aceptar evidencias.",
+            "zh_title": "科学也可能会出错",
+            "zh_text": "研究人员可能会犯错，研究结果可能无法复现，新的证据也可能会改变原有结论。自我修正正是科学方法的特点。科学怀疑精神会追问有哪些证据支持某项结论；而盲目排斥则是在预先拒绝接受任何证据。",
+            "hi_title": "विज्ञान भी गलत हो सकता है",
+            "hi_text": "शोधकर्ता गलतियां कर सकते हैं, अध्ययनों को दोहराया नहीं जा सकता है और नए सबूत निष्कर्षों को बदल सकते हैं। समीक्षा वैज्ञानिक पद्धति की एक विशेषता है। वैज्ञानिक संदेहवाद पूछता है कि कौन से सबूत किसी निष्कर्ष का समर्थन करते हैं; जबकि स्वतः अस्वीकृति पहले से ही सबूतों को स्वीकार न करने का निर्णय ले लेती है।",
+            "fr_title": "La science peut aussi se tromper",
+            "fr_text": "Les chercheurs peuvent faire des erreurs, des études peuvent ne pas être reproduites et de nouvelles preuves peuvent modifier les conclusions. La révision est une caractéristique de la méthode scientifique. Le scepticisme scientifique demande quelles preuves soutiennent une conclusion ; le rejet automatique décide de ne pas accepter les preuves."
         },
         {
             "pt_title": "O ciclo do problema",
             "pt_text": "A disputa por atenção favorece certos conteúdos; recomendações personalizam o que vemos; opiniões muito visíveis podem parecer maioria; e a IA amplia a produção de mensagens. Isso torna mais difícil verificar autenticidade e encontrar informação confiável.",
             "en_title": "The cycle of the problem",
-            "en_text": "Competition for attention favors some content; recommendations personalize what we see; highly visible opinions may seem like the majority; and AI increases message production. This makes authenticity harder to verify and reliable information harder to find."
+            "en_text": "Competition for attention favors some content; recommendations personalize what we see; highly visible opinions may seem like the majority; and AI increases message production. This makes authenticity harder to verify and reliable information harder to find.",
+            "es_title": "El ciclo del problema",
+            "es_text": "La disputa por la atención favorece ciertos contenidos; las recomendaciones personalizan lo que vemos; las opiniones muy visibles pueden parecer mayoría; y la IA amplía la producción de mensajes. Esto hace más difícil verificar la autenticidad y encontrar información confiable.",
+            "zh_title": "问题的恶性循环",
+            "zh_text": "对注意力的争夺使特定内容占据优势；推荐算法个性化定制了我们看到的内容；高曝光的观点看似代表多数；而人工智能又扩大了信息的生产规模。这使得核实信息真伪和寻找可靠信息变得更加困难。",
+            "hi_title": "समस्या का चक्र",
+            "hi_text": "ध्यान आकर्षित करने की प्रतिस्पर्धा कुछ विशेष सामग्री को बढ़ावा देती है; अनुशंसाएं हम जो देखते हैं उसे वैयक्तिकृत करती हैं; अत्यधिक दिखाई देने वाली राय बहुमत लग सकती है; और एआई संदेशों के उत्पादन को बढ़ाता है। इससे प्रामाणिकता की पुष्टि करना और विश्वसनीय जानकारी खोजना अधिक कठिन हो जाता है।",
+            "fr_title": "Le cycle du problème",
+            "fr_text": "La course à l'attention favorise certains contenus ; les recommandations personnalisent ce que nous voyons ; les opinions très visibles peuvent sembler majoritaires ; et l'IA amplifie la production de messages. Cela rend plus difficile la vérification de l'authenticité et la recherche d'informations fiables."
         },
         {
             "pt_title": "Possíveis soluções",
             "pt_text": "Não há solução única. O PDF destaca educação midiática e científica, verificação de fontes, reconhecimento de manipulações, compreensão de conteúdos artificiais, transparência das plataformas, acesso a dados para pesquisadores e evolução da comunicação científica.",
             "en_title": "Possible solutions",
-            "en_text": "There is no single solution. The source highlights media and science education, source checking, recognizing manipulation and artificial content, platform transparency, researcher access to data and improved science communication."
+            "en_text": "There is no single solution. The source highlights media and science education, source checking, recognizing manipulation and artificial content, platform transparency, researcher access to data and improved science communication.",
+            "es_title": "Posibles soluciones",
+            "es_text": "No existe una solución única. La fuente destaca la educación mediática y científica, la verificación de fuentes, el reconocimiento de manipulaciones, la comprensión de contenidos artificiales, la transparencia de las plataformas, el acceso a datos para investigadores y la evolución de la comunicación científica.",
+            "zh_title": "可能的解决方案",
+            "zh_text": "没有单一的解决方案。资料强调了媒介与科学素养教育、信息来源核查、识别信息操纵、理解人工智能生成内容、提高平台透明度、向研究人员开放数据以及改进科学传播方式。",
+            "hi_title": "संभावित समाधान",
+            "hi_text": "इसका कोई एक समाधान नहीं है। स्रोत मीडिया और वैज्ञानिक शिक्षा, स्रोतों की जांच, हेरफेर की पहचान, कृत्रिम सामग्री की समझ, प्लेटफॉर्म की पारदर्शिता, शोधकर्ताओं के लिए डेटा तक पहुंच और वैज्ञानिक संचार के विकास पर प्रकाश डालता है।",
+            "fr_title": "Solutions possibles",
+            "fr_text": "Il n'y a pas de solution unique. La source met en avant l'éducation aux médias et aux sciences, la vérification des sources, la reconnaissance des manipulations, la compréhension des contenus artificiels, la transparence des plateformes, l'accès aux données pour les chercheurs et l'évolution de la communication scientifique."
         }
     ],
     "sections": [
@@ -156,25 +356,57 @@
             "pt_title": "Tecnologia assistiva",
             "pt_text": "Recursos como leitores de tela, legendas, teclados adaptados e reconhecimento de voz podem ampliar autonomia e participação.",
             "en_title": "Assistive technology",
-            "en_text": "Tools such as screen readers, captions, adapted keyboards and voice recognition can expand independence and participation."
+            "en_text": "Tools such as screen readers, captions, adapted keyboards and voice recognition can expand independence and participation.",
+            "es_title": "Tecnología de asistencia",
+            "es_text": "Recursos como lectores de pantalla, subtítulos, teclados adaptados y reconocimiento de voz pueden ampliar la autonomía y la participación.",
+            "zh_title": "辅助技术",
+            "zh_text": "屏幕阅读器、字幕、适配键盘和语音识别等工具可以增强自主性和参与度。",
+            "hi_title": "सहायक तकनीक (असिस्टिव टेक्नोलॉजी)",
+            "hi_text": "स्क्रीन रीडर, कैप्शन, अनुकूलित कीबोर्ड और वॉयस रिकग्निशन जैसे संसाधन स्वायत्तता और भागीदारी को बढ़ा सकते हैं।",
+            "fr_title": "Technologie d'assistance",
+            "fr_text": "Des outils tels que les lecteurs d'écran, les sous-titres, les claviers adaptés et la reconnaissance vocale peuvent accroître l'autonomie et la participation."
         },
         {
             "pt_title": "Acessibilidade digital",
             "pt_text": "Um site acessível oferece navegação por teclado, contraste adequado, texto alternativo, estrutura clara e conteúdo compreensível.",
             "en_title": "Digital accessibility",
-            "en_text": "An accessible site supports keyboard navigation, suitable contrast, alt text, clear structure and understandable content."
+            "en_text": "An accessible site supports keyboard navigation, suitable contrast, alt text, clear structure and understandable content.",
+            "es_title": "Accesibilidad digital",
+            "es_text": "Un sitio accesible ofrece navegación por teclado, contraste adecuado, texto alternativo, estructura clara y contenido comprensible.",
+            "zh_title": "数字无障碍",
+            "zh_text": "无障碍网站提供键盘导航、适宜的对比度、替代文本、清晰的结构以及易于理解的内容。",
+            "hi_title": "डिजिटल सुगम्यता (एक्सेसिबिलिटी)",
+            "hi_text": "एक सुगम वेबसाइट कीबोर्ड नेविगेशन, उपयुक्त कंट्रास्ट, वैकल्पिक टेक्स्ट (ऑल्ट टेक्स्ट), स्पष्ट संरचना और समझने योग्य सामग्री प्रदान करती है।",
+            "fr_title": "Accessibilité numérique",
+            "fr_text": "Un site accessible offre une navigation au clavier, un contraste adapté, un texte alternatif, une structure claire et un contenu compréhensible."
         },
         {
             "pt_title": "Inclusão social",
             "pt_text": "A inclusão digital depende de conexão, dispositivos, acessibilidade, habilidades e apoio, não apenas de estar online.",
             "en_title": "Social inclusion",
-            "en_text": "Digital inclusion depends on connectivity, devices, accessibility, skills and support—not merely being online."
+            "en_text": "Digital inclusion depends on connectivity, devices, accessibility, skills and support—not merely being online.",
+            "es_title": "Inclusión social",
+            "es_text": "La inclusión digital depende de la conexión, los dispositivos, la accesibilidad, las habilidades y el apoyo, no solo de estar en línea.",
+            "zh_title": "社会包容",
+            "zh_text": "数字包容取决于网络连接、设备、无障碍环境、数字技能和支持，而不仅仅是接入互联网。",
+            "hi_title": "सामाजिक समावेशन",
+            "hi_text": "डिजिटल समावेशन कनेक्टिविटी, उपकरणों, सुगम्यता, कौशल और समर्थन पर निर्भर करता है, न कि केवल ऑनलाइन होने पर।",
+            "fr_title": "Inclusion sociale",
+            "fr_text": "L'inclusion numérique dépend de la connexion, des appareils, de l'accessibilité, des compétences et du soutien, et pas seulement du fait d'être en ligne."
         },
         {
             "pt_title": "Inclusão digital",
             "pt_text": "Acesso significativo combina internet, equipamento adequado, habilidades digitais e possibilidade de participação.",
             "en_title": "Digital inclusion",
-            "en_text": "Meaningful access combines internet, suitable equipment, digital skills and the ability to participate."
+            "en_text": "Meaningful access combines internet, suitable equipment, digital skills and the ability to participate.",
+            "es_title": "Inclusión digital",
+            "es_text": "El acceso significativo combina internet, equipamiento adecuado, habilidades digitales y posibilidad de participación.",
+            "zh_title": "数字包容",
+            "zh_text": "有意义的数字接入结合了互联网、合适的设备、数字技能以及参与的能力。",
+            "hi_title": "डिजिटल समावेशन",
+            "hi_text": "सार्थक पहुंच इंटरनेट, उपयुक्त उपकरण, डिजिटल कौशल और भागीदारी की संभावना को जोड़ती है।",
+            "fr_title": "Inclusion numérique",
+            "fr_text": "Un accès significatif combine internet, un équipement adapté, des compétences numériques et la possibilité de participer."
         }
     ]
 }
