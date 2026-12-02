@@ -84,8 +84,42 @@
     </section>
 
     <section id="quiz" class="section quiz-section">
-      <div class="wrap quiz-card"><div><p class="eyebrow" data-pt="APRENDA E TESTE" data-en="LEARN & TEST" data-es="APRENDE Y PRUEBA" data-zh="学习与测试" data-hi="सीखें और परखें" data-fr="APPRENEZ ET TESTEZ">APRENDA E TESTE</p><h2 data-pt="Informação viral é sempre verdadeira?" data-en="Is viral information always true?" data-es="¿La información viral es siempre verdadera?" data-zh="病毒式传播的信息总是真实的吗？" data-hi="क्या वायरल जानकारी हमेशा सच होती है?" data-fr="Une information virale est-elle toujours vraie ?">Informação viral é sempre verdadeira?</h2><p data-pt="Faça uma pergunta rápida sobre pensamento crítico." data-en="Try a quick question about critical thinking." data-es="Responde una pregunta rápida sobre pensamiento crítico." data-zh="回答一个关于批判性思维的快速问题。" data-hi="आलोचनात्मक सोच पर एक त्वरित प्रश्न का उत्तर दें。" data-fr="Répondez à une question rapide sur l'esprit critique.">Faça uma pergunta rápida sobre pensamento crítico.</p></div>
-        <div class="quiz-area"><p id="quizQuestion" data-pt="Muitas curtidas comprovam que uma informação é verdadeira?" data-en="Do many likes prove information is true?" data-es="¿Muchos «me gusta» prueban que una información es verdadera?" data-zh="很多点赞能证明一条信息是真实的吗？" data-hi="क्या बहुत सारे लाइक्स यह साबित करते हैं कि जानकारी सच है?" data-fr="Beaucoup de « J'aime » prouvent-ils qu'une information est vraie ?">Muitas curtidas comprovam que uma informação é verdadeira?</p><div class="quiz-options"><button type="button" data-answer="no" data-pt="Não. Popularidade não é evidência." data-en="No. Popularity is not evidence." data-es="No. La popularidad no es evidencia." data-zh="不是。流行度不是证据。" data-hi="नहीं। लोकप्रियता सबूत नहीं है।" data-fr="Non. La popularité n'est pas une preuve.">Não. Popularidade não é evidência.</button><button type="button" data-answer="yes" data-pt="Sim. Quanto mais curtidas, mais confiável." data-en="Yes. More likes mean more reliable." data-es="Sí. Cuantos más «me gusta», más confiable." data-zh="是的。点赞越多越可靠。" data-hi="हाँ। जितने अधिक लाइक्स, उतना अधिक विश्वसनीय।" data-fr="Oui. Plus il y a de « J'aime », plus c'est fiable.">Sim. Quanto mais curtidas, mais confiável.</button></div><p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p></div>
+      <div class="wrap quiz-card">
+        <div>
+          <p class="eyebrow" data-pt="APRENDA E TESTE" data-en="LEARN & TEST" data-es="APRENDE Y PONTE A PRUEBA" data-zh="学习与测试" data-hi="सीखें और परखें" data-fr="APPRENEZ ET TESTEZ">APRENDA E TESTE</p>
+          <h2 data-pt="Acessibilidade: mito ou verdade?" data-en="Accessibility: myth or fact?" data-es="Accesibilidad: ¿mito o realidad?" data-zh="无障碍：误区还是事实？" data-hi="सुगम्यता: मिथक या तथ्य?" data-fr="Accessibilité : mythe ou réalité ?">Acessibilidade: mito ou verdade?</h2>
+          <p data-pt="Teste seus conhecimentos sobre neurodivergência, deficiência física e condições de saúde mental. São cinco afirmações de verdadeiro ou falso." data-en="Test your knowledge about neurodivergence, physical disability and mental health conditions. There are five true-or-false statements." data-es="Pon a prueba tus conocimientos sobre neurodivergencia, discapacidad física y condiciones de salud mental. Son cinco afirmaciones de verdadero o falso." data-zh="测试你对神经多样性、肢体残障和心理健康状况的了解。共有五道判断题。" data-hi="न्यूरोडाइवर्सिटी, शारीरिक दिव्यांगता और मानसिक स्वास्थ्य स्थितियों के बारे में अपना ज्ञान परखें। पाँच सही या गलत कथन हैं।" data-fr="Testez vos connaissances sur la neurodivergence, le handicap physique et les troubles de santé mentale. Cinq affirmations à juger.">Teste seus conhecimentos sobre neurodivergência, deficiência física e condições de saúde mental. São cinco afirmações de verdadeiro ou falso.</p>
+        </div>
+
+        <div class="quiz-area" aria-labelledby="quizQuestion">
+          <div class="quiz-topline">
+            <span id="quizProgress" class="quiz-progress" aria-live="polite">Pergunta 1 de 5</span>
+            <span class="quiz-type" data-pt="VERDADEIRO OU FALSO" data-en="TRUE OR FALSE" data-es="VERDADERO O FALSO" data-zh="判断题" data-hi="सही या गलत" data-fr="VRAI OU FAUX">VERDADEIRO OU FALSO</span>
+          </div>
+          <div class="quiz-progress-track" aria-hidden="true"><span id="quizProgressBar"></span></div>
+          <p id="quizQuestion" class="quiz-question">Pessoas autistas podem apresentar diferenças na sensibilidade a sons, luzes, cheiros ou texturas.</p>
+          <div id="quizOptions" class="quiz-options">
+            <button id="quizTrue" type="button" data-answer="true">Verdadeiro</button>
+            <button id="quizFalse" type="button" data-answer="false">Falso</button>
+          </div>
+          <p id="quizFeedback" class="quiz-feedback" aria-live="polite" aria-atomic="true"></p>
+          <div class="quiz-controls">
+            <span id="quizScore" class="quiz-score" aria-live="polite"></span>
+            <button id="quizNext" class="quiz-next" type="button" disabled>Próxima pergunta</button>
+            <button id="quizRestart" class="quiz-next" type="button" hidden>Refazer quiz</button>
+          </div>
+        </div>
+      </div>
+      <div class="wrap quiz-sources">
+        <p data-pt="Conteúdo baseado em materiais de referência:" data-en="Content based on these reference sources:" data-es="Contenido basado en estas fuentes de referencia:" data-zh="内容参考以下资料：" data-hi="सामग्री इन संदर्भ स्रोतों पर आधारित है:" data-fr="Contenu basé sur ces sources de référence :">Conteúdo baseado em materiais de referência:</p>
+        <ul>
+          <li><a href="https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder" target="_blank" rel="noopener noreferrer">National Institute of Mental Health — Autismo</a></li>
+          <li><a href="https://www.w3.org/WAI/WCAG2/supplemental/objectives/o3-clear-content/" target="_blank" rel="noopener noreferrer">W3C — Conteúdo claro e compreensível</a></li>
+          <li><a href="https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-9-%20accessibility.html" target="_blank" rel="noopener noreferrer">ONU — Artigo 9: Acessibilidade</a></li>
+          <li><a href="https://iris.who.int/bitstream/handle/10665/336857/9789290618928-eng.pdf" target="_blank" rel="noopener noreferrer">OMS — Lista de verificação de acessibilidade física</a></li>
+          <li><a href="https://www.who.int/news-room/fact-sheets/detail/depression" target="_blank" rel="noopener noreferrer">OMS — Depressão</a></li>
+          <li><a href="https://www.who.int/news-room/fact-sheets/detail/mental-disorders" target="_blank" rel="noopener noreferrer">OMS — Transtornos mentais e estigma</a></li>
+        </ul>
       </div>
     </section>
 

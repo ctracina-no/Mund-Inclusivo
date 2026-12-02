@@ -140,6 +140,7 @@ function updateLang() {
   if (year) year.textContent = new Date().getFullYear();
 
   if (activeModalItem) updateModalContent(activeModalItem);
+  renderQuiz();
 }
 
 function getTheme() {
@@ -315,14 +316,223 @@ $$('nav a').forEach((link) => {
   });
 });
 
-$$('[data-answer]').forEach((button) => {
-  button.addEventListener('click', () => {
-    const feedback = $('#quizFeedback');
-    if (!feedback) return;
-    const isCorrect = button.dataset.answer === 'no';
-    feedback.textContent = isCorrect ? currentText().quizOk : currentText().quizNo;
-    feedback.style.color = isCorrect ? '#087a55' : '#b65c10';
-  });
+const quizContent = {
+  pt: {
+    trueLabel: 'Verdadeiro', falseLabel: 'Falso', next: 'Próxima pergunta', result: 'Ver resultado', restart: 'Refazer quiz',
+    progress: (n) => `Pergunta ${n} de 5`, score: (n) => `Acertos: ${n}/5`, complete: 'Quiz concluído!',
+    final: (n) => `Você acertou ${n} de 5 perguntas.`, correct: 'Você acertou!', incorrect: 'Não foi dessa vez.',
+    questions: [
+      { statement: 'Pessoas autistas podem apresentar diferenças na sensibilidade a sons, luzes, cheiros ou texturas.', truth: true,
+        explanation: 'O Instituto Nacional de Saúde Mental dos EUA explica que pessoas autistas podem ser mais ou menos sensíveis a estímulos como luz, som, roupas e temperatura.' },
+      { statement: 'Linguagem clara, instruções curtas e uma navegação previsível podem tornar conteúdos digitais mais acessíveis para pessoas com diferentes necessidades cognitivas e de aprendizagem.', truth: true,
+        explanation: 'O W3C recomenda palavras fáceis, frases curtas, instruções separadas e estruturas consistentes para facilitar a compreensão e a navegação.' },
+      { statement: 'A acessibilidade física se resume a instalar uma rampa na entrada; portas, corredores, transporte e circulação interna não fazem parte dela.', truth: false,
+        correction: 'A acessibilidade também envolve rotas sem obstáculos, portas adequadas, circulação nos espaços, transporte e acesso a diferentes ambientes e serviços.' },
+      { statement: 'A depressão é apenas uma tristeza passageira e não pode afetar o sono, a energia ou a concentração.', truth: false,
+        correction: 'A depressão é diferente de oscilações comuns de humor e pode envolver alterações no sono, cansaço e dificuldade de concentração.' },
+      { statement: 'O estigma social pode dificultar que pessoas com transtornos mentais procurem e recebam cuidados de saúde.', truth: true,
+        explanation: 'A Organização Mundial da Saúde identifica o estigma associado aos transtornos mentais como uma das barreiras ao acesso ao cuidado.' }
+    ]
+  },
+  en: {
+    trueLabel: 'True', falseLabel: 'False', next: 'Next question', result: 'See result', restart: 'Retake quiz',
+    progress: (n) => `Question ${n} of 5`, score: (n) => `Correct: ${n}/5`, complete: 'Quiz completed!',
+    final: (n) => `You got ${n} out of 5 questions right.`, correct: 'That’s right!', incorrect: 'Not quite.',
+    questions: [
+      { statement: 'Autistic people may experience differences in sensitivity to sounds, lights, smells or textures.', truth: true,
+        explanation: 'The US National Institute of Mental Health explains that autistic people may be more or less sensitive to stimuli such as light, sound, clothing and temperature.' },
+      { statement: 'Clear language, short instructions and predictable navigation can make digital content more accessible to people with different cognitive and learning needs.', truth: true,
+        explanation: 'W3C recommends easy words, short sentences, separate instructions and consistent structures to support understanding and navigation.' },
+      { statement: 'Physical accessibility only means installing a ramp at the entrance; doors, corridors, transport and indoor routes are not part of it.', truth: false,
+        correction: 'Accessibility also includes obstacle-free routes, suitable doors, movement through spaces, transport and access to different places and services.' },
+      { statement: 'Depression is only temporary sadness and cannot affect sleep, energy or concentration.', truth: false,
+        correction: 'Depression is different from ordinary mood changes and may involve sleep problems, tiredness and difficulty concentrating.' },
+      { statement: 'Social stigma can make it harder for people with mental health conditions to seek and receive care.', truth: true,
+        explanation: 'The World Health Organization identifies stigma associated with mental disorders as one barrier to accessing care.' }
+    ]
+  },
+  es: {
+    trueLabel: 'Verdadero', falseLabel: 'Falso', next: 'Siguiente pregunta', result: 'Ver resultado', restart: 'Repetir cuestionario',
+    progress: (n) => `Pregunta ${n} de 5`, score: (n) => `Aciertos: ${n}/5`, complete: '¡Cuestionario terminado!',
+    final: (n) => `Has acertado ${n} de 5 preguntas.`, correct: '¡Muy bien!', incorrect: 'No exactamente.',
+    questions: [
+      { statement: 'Las personas autistas pueden presentar diferencias en la sensibilidad a sonidos, luces, olores o texturas.', truth: true,
+        explanation: 'El Instituto Nacional de Salud Mental de EE. UU. explica que las personas autistas pueden tener mayor o menor sensibilidad a estímulos como la luz, el sonido, la ropa y la temperatura.' },
+      { statement: 'El lenguaje claro, las instrucciones breves y la navegación previsible pueden hacer que el contenido digital sea más accesible para personas con distintas necesidades cognitivas y de aprendizaje.', truth: true,
+        explanation: 'W3C recomienda palabras sencillas, frases cortas, instrucciones separadas y estructuras coherentes para facilitar la comprensión y la navegación.' },
+      { statement: 'La accesibilidad física consiste únicamente en instalar una rampa en la entrada; las puertas, los pasillos, el transporte y los recorridos interiores no forman parte de ella.', truth: false,
+        correction: 'La accesibilidad también incluye rutas sin obstáculos, puertas adecuadas, circulación por los espacios, transporte y acceso a distintos lugares y servicios.' },
+      { statement: 'La depresión es solo una tristeza pasajera y no puede afectar al sueño, la energía o la concentración.', truth: false,
+        correction: 'La depresión es diferente de los cambios habituales de humor y puede incluir alteraciones del sueño, cansancio y dificultades de concentración.' },
+      { statement: 'El estigma social puede dificultar que las personas con trastornos mentales busquen y reciban atención.', truth: true,
+        explanation: 'La Organización Mundial de la Salud identifica el estigma asociado a los trastornos mentales como una barrera para acceder a la atención.' }
+    ]
+  },
+  zh: {
+    trueLabel: '正确', falseLabel: '错误', next: '下一题', result: '查看结果', restart: '重新测验',
+    progress: (n) => `第 ${n} 题，共 5 题`, score: (n) => `答对：${n}/5`, complete: '测验完成！',
+    final: (n) => `你答对了 5 题中的 ${n} 题。`, correct: '回答正确！', incorrect: '再试一次。',
+    questions: [
+      { statement: '自闭症人士可能对声音、光线、气味或质地有不同的感官敏感度。', truth: true,
+        explanation: '美国国家精神卫生研究所说明，自闭症人士对光线、声音、衣物和温度等刺激可能更加敏感，也可能不那么敏感。' },
+      { statement: '清晰的语言、简短的说明和可预测的导航，可以让数字内容更容易被具有不同认知和学习需求的人使用。', truth: true,
+        explanation: 'W3C 建议使用简单词语、短句、分步骤说明和一致的结构，以帮助理解和浏览。' },
+      { statement: '无障碍环境只需要在入口安装坡道；门、走廊、交通和室内通道都不属于无障碍设计。', truth: false,
+        correction: '无障碍还包括无障碍通道、合适的门、空间内的通行、交通，以及进入不同场所和服务的便利。' },
+      { statement: '抑郁症只是一时的悲伤，不会影响睡眠、精力或注意力。', truth: false,
+        correction: '抑郁症不同于日常情绪波动，可能伴随睡眠变化、疲劳和注意力困难。' },
+      { statement: '社会污名可能使患有心理健康问题的人更难寻求和获得照护。', truth: true,
+        explanation: '世界卫生组织指出，与精神障碍相关的污名是获得照护的障碍之一。' }
+    ]
+  },
+  hi: {
+    trueLabel: 'सही', falseLabel: 'गलत', next: 'अगला प्रश्न', result: 'परिणाम देखें', restart: 'क्विज़ फिर से करें',
+    progress: (n) => `प्रश्न ${n} / 5`, score: (n) => `सही उत्तर: ${n}/5`, complete: 'क्विज़ पूरा हुआ!',
+    final: (n) => `आपने 5 में से ${n} प्रश्नों के सही उत्तर दिए।`, correct: 'बिल्कुल सही!', incorrect: 'यह सही नहीं है।',
+    questions: [
+      { statement: 'ऑटिस्टिक लोगों में ध्वनि, रोशनी, गंध या बनावट के प्रति संवेदनशीलता अलग-अलग हो सकती है।', truth: true,
+        explanation: 'अमेरिका का नेशनल इंस्टीट्यूट ऑफ मेंटल हेल्थ बताता है कि ऑटिस्टिक लोग रोशनी, आवाज़, कपड़ों और तापमान जैसे उद्दीपनों के प्रति अधिक या कम संवेदनशील हो सकते हैं।' },
+      { statement: 'स्पष्ट भाषा, छोटे निर्देश और अनुमानित नेविगेशन अलग-अलग संज्ञानात्मक और सीखने की ज़रूरतों वाले लोगों के लिए डिजिटल सामग्री को अधिक सुलभ बना सकते हैं।', truth: true,
+        explanation: 'W3C समझ और नेविगेशन में मदद के लिए सरल शब्दों, छोटे वाक्यों, अलग-अलग निर्देशों और एकसमान संरचना की सलाह देता है।' },
+      { statement: 'शारीरिक सुगम्यता का मतलब केवल प्रवेश द्वार पर रैंप लगाना है; दरवाज़े, गलियारे, परिवहन और अंदर के रास्ते इसका हिस्सा नहीं हैं।', truth: false,
+        correction: 'सुगम्यता में बाधा-रहित रास्ते, उपयुक्त दरवाज़े, स्थानों के भीतर आवाजाही, परिवहन और विभिन्न स्थानों व सेवाओं तक पहुँच भी शामिल है।' },
+      { statement: 'अवसाद केवल थोड़े समय की उदासी है और यह नींद, ऊर्जा या एकाग्रता को प्रभावित नहीं कर सकता।', truth: false,
+        correction: 'अवसाद सामान्य मनोदशा में होने वाले बदलावों से अलग है और इसमें नींद की समस्या, थकान तथा एकाग्रता में कठिनाई हो सकती है।' },
+      { statement: 'सामाजिक कलंक मानसिक स्वास्थ्य स्थितियों वाले लोगों के लिए सहायता माँगना और प्राप्त करना कठिन बना सकता है।', truth: true,
+        explanation: 'विश्व स्वास्थ्य संगठन मानसिक विकारों से जुड़े कलंक को देखभाल प्राप्त करने में एक बाधा मानता है।' }
+    ]
+  },
+  fr: {
+    trueLabel: 'Vrai', falseLabel: 'Faux', next: 'Question suivante', result: 'Voir le résultat', restart: 'Recommencer le quiz',
+    progress: (n) => `Question ${n} sur 5`, score: (n) => `Bonnes réponses : ${n}/5`, complete: 'Quiz terminé !',
+    final: (n) => `Vous avez obtenu ${n} bonne(s) réponse(s) sur 5.`, correct: 'Exact !', incorrect: 'Pas tout à fait.',
+    questions: [
+      { statement: 'Les personnes autistes peuvent présenter des différences de sensibilité aux sons, à la lumière, aux odeurs ou aux textures.', truth: true,
+        explanation: 'Le National Institute of Mental Health des États-Unis explique que les personnes autistes peuvent être plus ou moins sensibles à des stimuli comme la lumière, le son, les vêtements et la température.' },
+      { statement: 'Un langage clair, des consignes courtes et une navigation prévisible peuvent rendre les contenus numériques plus accessibles aux personnes ayant différents besoins cognitifs et d’apprentissage.', truth: true,
+        explanation: 'Le W3C recommande des mots simples, des phrases courtes, des consignes séparées et des structures cohérentes pour faciliter la compréhension et la navigation.' },
+      { statement: 'L’accessibilité physique consiste uniquement à installer une rampe à l’entrée ; les portes, les couloirs, les transports et les déplacements à l’intérieur n’en font pas partie.', truth: false,
+        correction: 'L’accessibilité comprend aussi des parcours sans obstacles, des portes adaptées, la circulation dans les espaces, les transports et l’accès aux différents lieux et services.' },
+      { statement: 'La dépression est seulement une tristesse passagère et ne peut pas affecter le sommeil, l’énergie ou la concentration.', truth: false,
+        correction: 'La dépression est différente des variations ordinaires de l’humeur et peut entraîner des troubles du sommeil, de la fatigue et des difficultés de concentration.' },
+      { statement: 'La stigmatisation sociale peut rendre plus difficile la recherche et l’accès aux soins pour les personnes ayant des troubles de santé mentale.', truth: true,
+        explanation: 'L’Organisation mondiale de la Santé identifie la stigmatisation liée aux troubles mentaux comme un obstacle à l’accès aux soins.' }
+    ]
+  }
+};
+
+let quizIndex = 0;
+let quizScore = 0;
+let quizAnswered = false;
+let quizSelectedAnswer = null;
+
+function renderQuiz() {
+  const questionElement = $('#quizQuestion');
+  const trueButton = $('#quizTrue');
+  const falseButton = $('#quizFalse');
+  const nextButton = $('#quizNext');
+  const restartButton = $('#quizRestart');
+  const feedback = $('#quizFeedback');
+  const progress = $('#quizProgress');
+  const progressBar = $('#quizProgressBar');
+  const score = $('#quizScore');
+  if (!questionElement || !trueButton || !falseButton || !nextButton || !restartButton) return;
+
+  const t = quizContent[lang] || quizContent.pt;
+  trueButton.textContent = t.trueLabel;
+  falseButton.textContent = t.falseLabel;
+  restartButton.textContent = t.restart;
+  score.textContent = t.score(quizScore);
+
+  if (quizIndex >= t.questions.length) {
+    progress.textContent = t.complete;
+    progressBar.style.width = '100%';
+    questionElement.textContent = t.complete;
+    $('#quizOptions').hidden = true;
+    feedback.textContent = t.final(quizScore);
+    feedback.className = 'quiz-feedback quiz-result';
+    nextButton.hidden = true;
+    restartButton.hidden = false;
+    score.textContent = '';
+    return;
+  }
+
+  const question = t.questions[quizIndex];
+  progress.textContent = t.progress(quizIndex + 1);
+  progressBar.style.width = `${(quizIndex / t.questions.length) * 100}%`;
+  questionElement.textContent = question.statement;
+  $('#quizOptions').hidden = false;
+  trueButton.classList.remove('correct-answer', 'incorrect-answer');
+  falseButton.classList.remove('correct-answer', 'incorrect-answer');
+  trueButton.setAttribute('aria-pressed', String(quizAnswered && quizSelectedAnswer === true));
+  falseButton.setAttribute('aria-pressed', String(quizAnswered && quizSelectedAnswer === false));
+  nextButton.hidden = false;
+  nextButton.textContent = quizIndex === t.questions.length - 1 ? t.result : t.next;
+  restartButton.hidden = true;
+
+  if (quizAnswered) {
+    const selectedButton = quizSelectedAnswer ? trueButton : falseButton;
+    const correctButton = question.truth ? trueButton : falseButton;
+    trueButton.disabled = true;
+    falseButton.disabled = true;
+    correctButton.classList.add('correct-answer');
+    if (selectedButton !== correctButton) selectedButton.classList.add('incorrect-answer');
+    const isCorrect = quizSelectedAnswer === question.truth;
+    feedback.textContent = `${isCorrect ? t.correct : t.incorrect} ${question.truth ? question.explanation : question.correction}`;
+    feedback.className = `quiz-feedback ${isCorrect ? 'feedback-correct' : 'feedback-incorrect'}`;
+    nextButton.disabled = false;
+  } else {
+    trueButton.disabled = false;
+    falseButton.disabled = false;
+    feedback.textContent = '';
+    feedback.className = 'quiz-feedback';
+    nextButton.disabled = true;
+  }
+}
+
+function answerQuiz(answer) {
+  if (quizAnswered) return;
+  const t = quizContent[lang] || quizContent.pt;
+  const question = t.questions[quizIndex];
+  if (!question) return;
+
+  quizAnswered = true;
+  quizSelectedAnswer = answer;
+  const isCorrect = answer === question.truth;
+  if (isCorrect) quizScore += 1;
+
+  const trueButton = $('#quizTrue');
+  const falseButton = $('#quizFalse');
+  const selectedButton = answer ? trueButton : falseButton;
+  const correctButton = question.truth ? trueButton : falseButton;
+  trueButton.disabled = true;
+  falseButton.disabled = true;
+  selectedButton.setAttribute('aria-pressed', 'true');
+  correctButton.classList.add('correct-answer');
+  if (!isCorrect) selectedButton.classList.add('incorrect-answer');
+
+  const feedback = $('#quizFeedback');
+  feedback.textContent = `${isCorrect ? t.correct : t.incorrect} ${question.truth ? question.explanation : question.correction}`;
+  feedback.classList.add(isCorrect ? 'feedback-correct' : 'feedback-incorrect');
+  $('#quizScore').textContent = t.score(quizScore);
+  $('#quizNext').disabled = false;
+}
+
+$('#quizTrue')?.addEventListener('click', () => answerQuiz(true));
+$('#quizFalse')?.addEventListener('click', () => answerQuiz(false));
+$('#quizNext')?.addEventListener('click', () => {
+  if (!quizAnswered) return;
+  quizIndex += 1;
+  quizAnswered = false;
+  quizSelectedAnswer = null;
+  renderQuiz();
+});
+$('#quizRestart')?.addEventListener('click', () => {
+  quizIndex = 0;
+  quizScore = 0;
+  quizAnswered = false;
+  quizSelectedAnswer = null;
+  renderQuiz();
 });
 
 // Inicialização: recupera preferências antes de carregar os cartões.

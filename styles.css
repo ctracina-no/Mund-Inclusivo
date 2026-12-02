@@ -978,3 +978,220 @@ nav a:hover {
         transition-duration: .01ms !important;
     }
 }
+
+/* Quiz de acessibilidade: progresso, feedback e navegação entre perguntas. */
+.quiz-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.quiz-progress {
+    color: var(--blue);
+    font-size: .82rem;
+    font-weight: 800;
+}
+
+.quiz-type {
+    color: var(--muted);
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .07em;
+    text-align: right;
+}
+
+.quiz-progress-track {
+    width: 100%;
+    height: 7px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    border-radius: 99px;
+    background: var(--line);
+}
+
+.quiz-progress-track span {
+    display: block;
+    width: 0;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--blue);
+    transition: width .2s ease;
+}
+
+.quiz-question {
+    min-height: 92px;
+    margin: 0 0 18px;
+    color: var(--ink);
+    font-size: 1.08rem;
+    font-weight: 750;
+    line-height: 1.55;
+}
+
+.quiz-options button {
+    min-height: 48px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: border-color .2s ease, background .2s ease;
+}
+
+.quiz-options button:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+.quiz-options button.correct-answer {
+    border: 2px solid #087a55;
+    background: #e8f7f0;
+    color: #075c40;
+}
+
+.quiz-options button.incorrect-answer {
+    border: 2px solid #b54732;
+    background: #fff0ed;
+    color: #8f2e1e;
+}
+
+.quiz-feedback {
+    min-height: 52px;
+    line-height: 1.55;
+}
+
+.quiz-feedback.feedback-correct {
+    color: #087a55;
+}
+
+.quiz-feedback.feedback-incorrect {
+    color: #9a3b27;
+}
+
+.quiz-feedback.quiz-result {
+    min-height: 0;
+    margin-top: 8px !important;
+    color: var(--ink);
+    font-size: 1.05rem;
+}
+
+.quiz-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.quiz-score {
+    color: var(--muted);
+    font-size: .82rem;
+    font-weight: 700;
+}
+
+.quiz-next {
+    border: 0;
+    border-radius: 10px;
+    padding: 11px 16px;
+    background: var(--blue);
+    color: #fff;
+    font: inherit;
+    font-size: .88rem;
+    font-weight: 750;
+    cursor: pointer;
+}
+
+.quiz-next:disabled {
+    cursor: not-allowed;
+    opacity: .45;
+}
+
+.quiz-options[hidden],
+.quiz-next[hidden],
+.quiz-controls [hidden] {
+    display: none !important;
+}
+
+.quiz-sources {
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: .78rem;
+}
+
+.quiz-sources p {
+    margin-bottom: 6px;
+}
+
+.quiz-sources ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px 20px;
+    margin: 0;
+    padding-left: 18px;
+}
+
+.quiz-sources a {
+    color: var(--blue);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.dark-mode .quiz-options button.correct-answer {
+    background: #123d31;
+    color: #d7ffeb;
+    border-color: #58c69a;
+}
+
+.dark-mode .quiz-options button.incorrect-answer {
+    background: #48251f;
+    color: #ffe1da;
+    border-color: #e58b78;
+}
+
+.dark-mode .quiz-feedback.feedback-correct {
+    color: #83e0b7;
+}
+
+.dark-mode .quiz-feedback.feedback-incorrect {
+    color: #ffad9b;
+}
+
+.dark-mode.high-contrast .quiz-options button.correct-answer,
+.dark-mode.high-contrast .quiz-options button.incorrect-answer {
+    background: #fff !important;
+    color: #000 !important;
+    border: 3px solid #000 !important;
+}
+
+@media(max-width:520px) {
+    .quiz-topline {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .quiz-type {
+        text-align: left;
+    }
+
+    .quiz-question {
+        min-height: 0;
+    }
+
+    .quiz-sources ul {
+        display: block;
+    }
+}
+
+.high-contrast .quiz-options button.correct-answer,
+.high-contrast .quiz-options button.incorrect-answer {
+    background: #fff !important;
+    color: #000 !important;
+    border: 3px solid #000 !important;
+}
+
+.high-contrast .quiz-feedback.feedback-correct,
+.high-contrast .quiz-feedback.feedback-incorrect {
+    color: #000 !important;
+    font-weight: 800;
+}
