@@ -1195,3 +1195,288 @@ nav a:hover {
     color: #000 !important;
     font-weight: 800;
 }
+
+
+/* =================================
+   ACESSIBILIDADE DE CORES
+================================= */
+
+.color-vision-control {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.color-vision-control label {
+    font-weight: 600;
+}
+
+.color-vision-control select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color, #888);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.color-vision-control p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+/* PROTANOPIA */
+html[data-color-vision="protanopia"] {
+    --cv-bg: #F0F4FA;
+    --cv-surface: #FFFFFF;
+    --cv-text: #172B4D;
+    --cv-primary: #174EA6;
+    --cv-secondary: #E69F00;
+    --cv-border: #7185A3;
+}
+
+/* DEUTERANOPIA */
+html[data-color-vision="deuteranopia"] {
+    --cv-bg: #EDF5FA;
+    --cv-surface: #FFFFFF;
+    --cv-text: #17324D;
+    --cv-primary: #005A9C;
+    --cv-secondary: #D97706;
+    --cv-border: #66869D;
+}
+
+/* TRITANOPIA */
+html[data-color-vision="tritanopia"] {
+    --cv-bg: #F8F0F7;
+    --cv-surface: #FFFFFF;
+    --cv-text: #35243D;
+    --cv-primary: #873B83;
+    --cv-secondary: #00866A;
+    --cv-border: #94738F;
+}
+
+/* ACROMATOPSIA */
+html[data-color-vision="achromatopsia"] {
+    --cv-bg: #EEEEEE;
+    --cv-surface: #FFFFFF;
+    --cv-text: #171717;
+    --cv-primary: #333333;
+    --cv-secondary: #777777;
+    --cv-border: #666666;
+}
+
+/* Aplicação das cores no site */
+html[data-color-vision] body {
+    background-color: var(--cv-bg) !important;
+    color: var(--cv-text) !important;
+}
+
+html[data-color-vision] header,
+html[data-color-vision] nav,
+html[data-color-vision] footer,
+html[data-color-vision] article,
+html[data-color-vision] .card,
+html[data-color-vision] .tools,
+html[data-color-vision] .modal-content {
+    background-color: var(--cv-surface) !important;
+    color: var(--cv-text) !important;
+    border-color: var(--cv-border) !important;
+}
+
+html[data-color-vision] h1,
+html[data-color-vision] h2,
+html[data-color-vision] h3 {
+    color: var(--cv-text) !important;
+}
+
+html[data-color-vision] a {
+    color: var(--cv-primary) !important;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+html[data-color-vision] button {
+    border-color: var(--cv-border) !important;
+}
+
+html[data-color-vision] button:not(#theme):not(#contrast) {
+    background-color: var(--cv-primary);
+    color: #FFFFFF;
+}
+
+html[data-color-vision] button:focus-visible,
+html[data-color-vision] a:focus-visible,
+html[data-color-vision] select:focus-visible {
+    outline: 3px solid var(--cv-secondary) !important;
+    outline-offset: 3px;
+}
+
+/* MODO ESCURO */
+html.dark-mode[data-color-vision] {
+    --cv-bg: #151D2B;
+    --cv-surface: #202C3D;
+    --cv-text: #F1F5F9;
+    --cv-border: #8293A8;
+}
+
+html.dark-mode[data-color-vision="protanopia"] {
+    --cv-primary: #72A9FF;
+    --cv-secondary: #FFD166;
+}
+
+html.dark-mode[data-color-vision="deuteranopia"] {
+    --cv-primary: #65B8E8;
+    --cv-secondary: #FFB454;
+}
+
+html.dark-mode[data-color-vision="tritanopia"] {
+    --cv-primary: #D99AD6;
+    --cv-secondary: #62D6B3;
+}
+
+html.dark-mode[data-color-vision="achromatopsia"] {
+    --cv-primary: #E0E0E0;
+    --cv-secondary: #AFAFAF;
+}
+
+html.dark-mode[data-color-vision] button:not(#theme):not(#contrast) {
+    color: #111111;
+}
+
+/* ALTO CONTRASTE TEM PRIORIDADE */
+html.high-contrast[data-color-vision] body {
+    background: #000000 !important;
+    color: #FFFFFF !important;
+}
+
+html.high-contrast[data-color-vision] header,
+html.high-contrast[data-color-vision] nav,
+html.high-contrast[data-color-vision] footer,
+html.high-contrast[data-color-vision] article,
+html.high-contrast[data-color-vision] .card,
+html.high-contrast[data-color-vision] .tools,
+html.high-contrast[data-color-vision] .modal-content {
+    background: #000000 !important;
+    color: #FFFFFF !important;
+    border: 2px solid #FFFFFF !important;
+}
+
+html.high-contrast[data-color-vision] a,
+html.high-contrast[data-color-vision] h1,
+html.high-contrast[data-color-vision] h2,
+html.high-contrast[data-color-vision] h3 {
+    color: #FFFF00 !important;
+}
+
+html.high-contrast[data-color-vision] button {
+    background: #000000 !important;
+    color: #FFFF00 !important;
+    border: 2px solid #FFFF00 !important;
+}
+
+
+/* =================================
+   MENU DE ACESSIBILIDADE
+================================= */
+
+.accessibility-menu {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.accessibility-toggle {
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* Painel que abre */
+.accessibility-panel {
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    z-index: 1000;
+
+    width: 290px;
+    max-width: calc(100vw - 30px);
+
+    padding: 20px;
+    border: 1px solid var(--border-color, #cccccc);
+    border-radius: 14px;
+
+    background: var(--surface, #ffffff);
+    color: var(--text, #222222);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Respeita o atributo hidden */
+.accessibility-panel[hidden] {
+    display: none;
+}
+
+.accessibility-panel h3 {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+.accessibility-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.accessibility-group > span,
+.accessibility-group > label {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.accessibility-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.accessibility-buttons button {
+    flex: 1;
+}
+
+.accessibility-panel select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color, #888888);
+    background: var(--surface, #ffffff);
+    color: var(--text, #222222);
+}
+
+.accessibility-panel button {
+    padding: 9px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.accessibility-panel button:focus-visible,
+.accessibility-panel select:focus-visible,
+.accessibility-toggle:focus-visible {
+    outline: 3px solid #e69f00;
+    outline-offset: 3px;
+}
+
+.accessibility-panel p {
+    margin: 0;
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+/* Ajustes para telas menores */
+@media (max-width: 600px) {
+    .accessibility-panel {
+        right: -55px;
+        width: min(290px, calc(100vw - 24px));
+    }
+}

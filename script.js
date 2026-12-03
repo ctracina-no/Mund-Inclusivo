@@ -141,6 +141,8 @@ function updateLang() {
 
   if (activeModalItem) updateModalContent(activeModalItem);
   renderQuiz();
+
+  updateColorVisionTexts();
 }
 
 function getTheme() {
@@ -539,3 +541,159 @@ $('#quizRestart')?.addEventListener('click', () => {
 loadPreferences();
 updateLang();
 loadContent();
+
+
+/* =================================
+   ACESSIBILIDADE DE CORES
+================================= */
+
+const colorVisionMode = document.getElementById("colorVisionMode");
+const colorVisionDescription = document.getElementById("colorVisionDescription");
+
+// Traduções das descrições
+const colorVisionTexts = {
+
+    pt: {
+        none: "Cores originais do site.",
+        protanopia: "Paleta adaptada para pessoas com protanopia.",
+        deuteranopia: "Paleta adaptada para pessoas com deuteranopia.",
+        tritanopia: "Paleta adaptada para pessoas com tritanopia.",
+        achromatopsia: "Paleta em escala de cinza para pessoas com acromatopsia."
+    },
+
+    en: {
+        none: "Original website colors.",
+        protanopia: "Adapted palette for people with protanopia.",
+        deuteranopia: "Adapted palette for people with deuteranopia.",
+        tritanopia: "Adapted palette for people with tritanopia.",
+        achromatopsia: "Grayscale palette for people with achromatopsia."
+    },
+
+    es: {
+        none: "Colores originales del sitio.",
+        protanopia: "Paleta adaptada para personas con protanopia.",
+        deuteranopia: "Paleta adaptada para personas con deuteranopia.",
+        tritanopia: "Paleta adaptada para personas con tritanopia.",
+        achromatopsia: "Paleta en escala de grises para personas con acromatopsia."
+    },
+
+    zh: {
+        none: "网站的原始颜色。",
+        protanopia: "为红色盲人士调整的配色方案。",
+        deuteranopia: "为绿色盲人士调整的配色方案。",
+        tritanopia: "为蓝黄色盲人士调整的配色方案。",
+        achromatopsia: "为全色盲人士提供的灰度配色方案。"
+    },
+
+    hi: {
+        none: "वेबसाइट के मूल रंग।",
+        protanopia: "प्रोटैनोपिया वाले लोगों के लिए अनुकूलित रंग।",
+        deuteranopia: "ड्यूटेरैनोपिया वाले लोगों के लिए अनुकूलित रंग।",
+        tritanopia: "ट्राइटैनोपिया वाले लोगों के लिए अनुकूलित रंग।",
+        achromatopsia: "अक्रोमैटोप्सिया वाले लोगों के लिए ग्रेस्केल रंग।"
+    },
+
+    fr: {
+        none: "Couleurs originales du site.",
+        protanopia: "Palette adaptée aux personnes atteintes de protanopie.",
+        deuteranopia: "Palette adaptée aux personnes atteintes de deutéranopie.",
+        tritanopia: "Palette adaptée aux personnes atteintes de tritanopie.",
+        achromatopsia: "Palette en niveaux de gris pour les personnes atteintes d'achromatopsie."
+    }
+
+};
+
+// Atualiza a descrição conforme o idioma e o modo
+function updateColorVisionTexts() {
+
+    const idiomaAtual = colorVisionTexts[lang]
+        ? lang
+        : "pt";
+
+    const modoAtual = colorVisionMode.value;
+
+    colorVisionDescription.textContent =
+        colorVisionTexts[idiomaAtual][modoAtual];
+
+}
+
+// Aplica o modo escolhido
+function aplicarModoDaltonismo(modo) {
+
+    document.documentElement.setAttribute(
+        "data-color-vision",
+        modo
+    );
+
+    colorVisionMode.value = modo;
+
+    localStorage.setItem("modoDaltonismo", modo);
+
+    updateColorVisionTexts();
+
+}
+
+// Detecta a escolha do visitante
+colorVisionMode.addEventListener("change", function () {
+
+    aplicarModoDaltonismo(colorVisionMode.value);
+
+});
+
+// Recupera a preferência salva
+const modoDaltonismoSalvo =
+    localStorage.getItem("modoDaltonismo") || "none";
+
+// Aplica a preferência ao carregar
+aplicarModoDaltonismo(modoDaltonismoSalvo);
+
+
+/* =================================
+   MENU DE ACESSIBILIDADE
+================================= */
+
+const accessibilityToggle =
+    document.getElementById("accessibilityToggle");
+
+const accessibilityPanel =
+    document.getElementById("accessibilityPanel");
+
+// Abre e fecha o painel
+accessibilityToggle.addEventListener("click", function () {
+
+    const estaAberto =
+        accessibilityToggle.getAttribute("aria-expanded") === "true";
+
+    accessibilityToggle.setAttribute(
+        "aria-expanded",
+        String(!estaAberto)
+    );
+
+    accessibilityPanel.hidden = estaAberto;
+
+});
+
+// Fecha ao clicar fora do menu
+document.addEventListener("click", function (event) {
+
+    const clicouDentro =
+        accessibilityToggle.contains(event.target) ||
+        accessibilityPanel.contains(event.target);
+
+    if (!clicouDentro) {
+        accessibilityPanel.hidden = true;
+        accessibilityToggle.setAttribute("aria-expanded", "false");
+    }
+
+});
+
+// Fecha ao pressionar Escape
+document.addEventListener("keydown", function (event) {
+
+    if (event.key === "Escape") {
+        accessibilityPanel.hidden = true;
+        accessibilityToggle.setAttribute("aria-expanded", "false");
+        accessibilityToggle.focus();
+    }
+
+});
