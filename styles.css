@@ -1132,8 +1132,7 @@ nav a:hover {
 
 .quiz-sources a {
     color: var(--blue);
-    text-decoration: underline;
-    text-underline-offset: 3px;
+    text-decoration: none;
 }
 
 .dark-mode .quiz-options button.correct-answer {
@@ -1215,7 +1214,7 @@ nav a:hover {
 .color-vision-control select {
     width: 100%;
     padding: 10px;
-    border: 1px solid var(--border-color, #888);
+    border: 1px solid var(--line);
     border-radius: 8px;
     cursor: pointer;
 }
@@ -1225,153 +1224,267 @@ nav a:hover {
     line-height: 1.5;
 }
 
+/* =================================
+   ACESSIBILIDADE DE CORES (DALTONISMO)
+   Cada modo redefine as variáveis do site (--blue, --ink, --bg...), então a
+   paleta vale para a página inteira. O modo "none" (padrão) não aplica nada.
+================================= */
+
 /* PROTANOPIA */
 html[data-color-vision="protanopia"] {
-    --cv-bg: #F0F4FA;
-    --cv-surface: #FFFFFF;
-    --cv-text: #172B4D;
-    --cv-primary: #174EA6;
-    --cv-secondary: #E69F00;
-    --cv-border: #7185A3;
+    --blue: #0b5cad;
+    --cyan: #e69f00;
+    --ink: #172b4d;
+    --muted: #44566f;
+    --bg: #f3f6fb;
+    --surface: #ffffff;
+    --line: #c5d0e0;
+    --soft: #e4eefa;
+    --cv-deep: #0a3a6b;
+    --cv-ok: #0b5cad;
+    --cv-ok-bg: #e3eefa;
+    --cv-bad: #8f4400;
+    --cv-bad-bg: #fff0dc;
+}
+
+html.dark-mode[data-color-vision="protanopia"] {
+    --blue: #6fb1ff;
+    --cyan: #ffc247;
+    --ink: #eef4ff;
+    --muted: #b8c6da;
+    --bg: #0d1626;
+    --surface: #16233a;
+    --line: #34476a;
+    --soft: #1b2d4a;
+    --cv-deep: #08203d;
+    --cv-ok: #bfe0ff;
+    --cv-ok-bg: #12304f;
+    --cv-bad: #ffd9a8;
+    --cv-bad-bg: #4a2e0a;
 }
 
 /* DEUTERANOPIA */
 html[data-color-vision="deuteranopia"] {
-    --cv-bg: #EDF5FA;
-    --cv-surface: #FFFFFF;
-    --cv-text: #17324D;
-    --cv-primary: #005A9C;
-    --cv-secondary: #D97706;
-    --cv-border: #66869D;
+    --blue: #00619f;
+    --cyan: #e08a00;
+    --ink: #17324d;
+    --muted: #41596f;
+    --bg: #eef5fa;
+    --surface: #ffffff;
+    --line: #bfd0dd;
+    --soft: #dfeef8;
+    --cv-deep: #08395e;
+    --cv-ok: #00619f;
+    --cv-ok-bg: #e0eef8;
+    --cv-bad: #8f4400;
+    --cv-bad-bg: #fff0dc;
+}
+
+html.dark-mode[data-color-vision="deuteranopia"] {
+    --blue: #6bbcf0;
+    --cyan: #ffb454;
+    --ink: #eef6ff;
+    --muted: #b6c8d8;
+    --bg: #0c1824;
+    --surface: #15283a;
+    --line: #32506a;
+    --soft: #1a3349;
+    --cv-deep: #082640;
+    --cv-ok: #c2e6ff;
+    --cv-ok-bg: #10334f;
+    --cv-bad: #ffd9a8;
+    --cv-bad-bg: #4a2e0a;
 }
 
 /* TRITANOPIA */
 html[data-color-vision="tritanopia"] {
-    --cv-bg: #F8F0F7;
-    --cv-surface: #FFFFFF;
-    --cv-text: #35243D;
-    --cv-primary: #873B83;
-    --cv-secondary: #00866A;
-    --cv-border: #94738F;
-}
-
-/* ACROMATOPSIA */
-html[data-color-vision="achromatopsia"] {
-    --cv-bg: #EEEEEE;
-    --cv-surface: #FFFFFF;
-    --cv-text: #171717;
-    --cv-primary: #333333;
-    --cv-secondary: #777777;
-    --cv-border: #666666;
-}
-
-/* Aplicação das cores no site */
-html[data-color-vision] body {
-    background-color: var(--cv-bg) !important;
-    color: var(--cv-text) !important;
-}
-
-html[data-color-vision] header,
-html[data-color-vision] nav,
-html[data-color-vision] footer,
-html[data-color-vision] article,
-html[data-color-vision] .card,
-html[data-color-vision] .tools,
-html[data-color-vision] .modal-content {
-    background-color: var(--cv-surface) !important;
-    color: var(--cv-text) !important;
-    border-color: var(--cv-border) !important;
-}
-
-html[data-color-vision] h1,
-html[data-color-vision] h2,
-html[data-color-vision] h3 {
-    color: var(--cv-text) !important;
-}
-
-html[data-color-vision] a {
-    color: var(--cv-primary) !important;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-}
-
-html[data-color-vision] button {
-    border-color: var(--cv-border) !important;
-}
-
-html[data-color-vision] button:not(#theme):not(#contrast) {
-    background-color: var(--cv-primary);
-    color: #FFFFFF;
-}
-
-html[data-color-vision] button:focus-visible,
-html[data-color-vision] a:focus-visible,
-html[data-color-vision] select:focus-visible {
-    outline: 3px solid var(--cv-secondary) !important;
-    outline-offset: 3px;
-}
-
-/* MODO ESCURO */
-html.dark-mode[data-color-vision] {
-    --cv-bg: #151D2B;
-    --cv-surface: #202C3D;
-    --cv-text: #F1F5F9;
-    --cv-border: #8293A8;
-}
-
-html.dark-mode[data-color-vision="protanopia"] {
-    --cv-primary: #72A9FF;
-    --cv-secondary: #FFD166;
-}
-
-html.dark-mode[data-color-vision="deuteranopia"] {
-    --cv-primary: #65B8E8;
-    --cv-secondary: #FFB454;
+    --blue: #a0306b;
+    --cyan: #00846c;
+    --ink: #35243d;
+    --muted: #5e4a66;
+    --bg: #fbf3f7;
+    --surface: #ffffff;
+    --line: #dcc5d3;
+    --soft: #f6e4ee;
+    --cv-deep: #5e1a45;
+    --cv-ok: #00695c;
+    --cv-ok-bg: #e0f5f1;
+    --cv-bad: #8e1f55;
+    --cv-bad-bg: #fbe6ee;
 }
 
 html.dark-mode[data-color-vision="tritanopia"] {
-    --cv-primary: #D99AD6;
-    --cv-secondary: #62D6B3;
+    --blue: #e59ac6;
+    --cyan: #5fd8bb;
+    --ink: #f7eef6;
+    --muted: #cdb9cb;
+    --bg: #1a1120;
+    --surface: #281a30;
+    --line: #52395c;
+    --soft: #33223d;
+    --cv-deep: #3a1230;
+    --cv-ok: #9bebdd;
+    --cv-ok-bg: #0f3b35;
+    --cv-bad: #ffc2da;
+    --cv-bad-bg: #4a1630;
+}
+
+/* ACHROMATOPSIA */
+html[data-color-vision="achromatopsia"] {
+    --blue: #2b2b2b;
+    --cyan: #777777;
+    --ink: #171717;
+    --muted: #505050;
+    --bg: #eeeeee;
+    --surface: #ffffff;
+    --line: #bdbdbd;
+    --soft: #e2e2e2;
+    --cv-deep: #1a1a1a;
+    --cv-ok: #111111;
+    --cv-ok-bg: #e6e6e6;
+    --cv-bad: #111111;
+    --cv-bad-bg: #ffffff;
 }
 
 html.dark-mode[data-color-vision="achromatopsia"] {
-    --cv-primary: #E0E0E0;
-    --cv-secondary: #AFAFAF;
+    --blue: #e6e6e6;
+    --cyan: #a8a8a8;
+    --ink: #f2f2f2;
+    --muted: #c0c0c0;
+    --bg: #141414;
+    --surface: #222222;
+    --line: #555555;
+    --soft: #2c2c2c;
+    --cv-deep: #0c0c0c;
+    --cv-ok: #ffffff;
+    --cv-ok-bg: #3a3a3a;
+    --cv-bad: #dddddd;
+    --cv-bad-bg: #222222;
 }
 
-html.dark-mode[data-color-vision] button:not(#theme):not(#contrast) {
-    color: #111111;
+/* Acromatopsia: remove qualquer cor restante (inclusive imagens) */
+html[data-color-vision="achromatopsia"] {
+    filter: grayscale(1);
 }
 
-/* ALTO CONTRASTE TEM PRIORIDADE */
-html.high-contrast[data-color-vision] body {
-    background: #000000 !important;
-    color: #FFFFFF !important;
+/* Cores que no CSS base estavam fixas (não usavam variáveis) */
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .site-header {
+    background: color-mix(in srgb, var(--surface) 90%, transparent);
 }
 
-html.high-contrast[data-color-vision] header,
-html.high-contrast[data-color-vision] nav,
-html.high-contrast[data-color-vision] footer,
-html.high-contrast[data-color-vision] article,
-html.high-contrast[data-color-vision] .card,
-html.high-contrast[data-color-vision] .tools,
-html.high-contrast[data-color-vision] .modal-content {
-    background: #000000 !important;
-    color: #FFFFFF !important;
-    border: 2px solid #FFFFFF !important;
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) nav,
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .lead,
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .hero-note,
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .source-note,
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .floating-card small {
+    color: var(--muted);
 }
 
-html.high-contrast[data-color-vision] a,
-html.high-contrast[data-color-vision] h1,
-html.high-contrast[data-color-vision] h2,
-html.high-contrast[data-color-vision] h3 {
-    color: #FFFF00 !important;
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .hero {
+    background: radial-gradient(circle at 82% 22%, color-mix(in srgb, var(--cyan) 25%, transparent) 0, transparent 28%), linear-gradient(125deg, var(--bg), var(--soft));
 }
 
-html.high-contrast[data-color-vision] button {
-    background: #000000 !important;
-    color: #FFFF00 !important;
-    border: 2px solid #FFFF00 !important;
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .primary {
+    background: var(--blue);
+    color: #fff;
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .ghost {
+    background: var(--surface);
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .light {
+    background: var(--surface);
+    color: var(--cv-deep);
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .dot {
+    background: var(--cyan);
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .floating-card {
+    background: var(--surface);
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .float-icon,
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .tag {
+    background: var(--soft);
+    color: var(--blue);
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .article-section {
+    background: var(--soft);
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .quiz-options button {
+    background: var(--surface);
+    color: var(--ink);
+    border-color: var(--line);
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .quiz-options button.correct-answer {
+    background: var(--cv-ok-bg);
+    color: var(--cv-ok);
+    border: 2px solid var(--cv-ok);
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .quiz-options button.incorrect-answer {
+    background: var(--cv-bad-bg);
+    color: var(--cv-bad);
+    border: 2px dashed var(--cv-bad);
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .quiz-options button.correct-answer::before {
+    content: "✓ ";
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .quiz-options button.incorrect-answer::before {
+    content: "✗ ";
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .quiz-feedback.feedback-correct {
+    color: var(--cv-ok);
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .quiz-feedback.feedback-incorrect {
+    color: var(--cv-bad);
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .quiz-next {
+    background: var(--blue);
+    color: var(--surface);
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .closing {
+    background: linear-gradient(120deg, var(--cv-deep), var(--blue));
+    color: #fff;
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .closing h2,
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .closing .eyebrow {
+    color: #fff;
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .closing .btn {
+    background: #fff;
+    color: var(--cv-deep);
+}
+
+html[data-color-vision]:not([data-color-vision="none"]):not(.high-contrast) .footer {
+    background: var(--cv-deep);
+    color: #fff;
+}
+
+/* Foco visível em todos os modos de cor */
+html[data-color-vision]:not([data-color-vision="none"]) button:focus-visible,
+html[data-color-vision]:not([data-color-vision="none"]) a:focus-visible,
+html[data-color-vision]:not([data-color-vision="none"]) select:focus-visible {
+    outline: 3px solid var(--cyan);
+    outline-offset: 3px;
 }
 
 
@@ -1401,11 +1514,11 @@ html.high-contrast[data-color-vision] button {
     max-width: calc(100vw - 30px);
 
     padding: 20px;
-    border: 1px solid var(--border-color, #cccccc);
+    border: 1px solid var(--line);
     border-radius: 14px;
 
-    background: var(--surface, #ffffff);
-    color: var(--text, #222222);
+    background: var(--surface);
+    color: var(--ink);
 
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 
@@ -1449,9 +1562,9 @@ html.high-contrast[data-color-vision] button {
     width: 100%;
     padding: 10px;
     border-radius: 8px;
-    border: 1px solid var(--border-color, #888888);
-    background: var(--surface, #ffffff);
-    color: var(--text, #222222);
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
 }
 
 .accessibility-panel button {
@@ -1479,4 +1592,28 @@ html.high-contrast[data-color-vision] button {
         right: -55px;
         width: min(290px, calc(100vw - 24px));
     }
+}
+
+/* Blocos do texto completo dos temas de inclusão no modal */
+.modal-label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 4px;
+    color: var(--blue);
+    font-family: Manrope, sans-serif;
+    font-size: .8rem;
+    font-weight: 800;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+.modal-label:first-child {
+    margin-top: 0;
+}
+
+.modal-block {
+    display: block;
+    color: var(--ink);
+    font-size: 1rem;
+    line-height: 1.65;
 }

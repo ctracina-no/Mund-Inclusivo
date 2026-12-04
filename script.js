@@ -3,7 +3,7 @@
 const $ = (selector) => document.querySelector(selector);
 const $$ = (selector) => [...document.querySelectorAll(selector)];
 
-const LANGUAGES = ['pt', 'en', 'es', 'zh', 'hi', 'fr'];
+const LANGUAGES = ['pt', 'en', 'es', 'zh', 'hi', 'fr', 'it', 'de'];
 const STORAGE_KEY = 'techIncentivaPreferences';
 
 const content = { articles: [], sections: [] };
@@ -48,6 +48,18 @@ const uiText = {
     langTag: 'fr', loadError: 'Impossible de charger le contenu. Vérifiez que content.json se trouve dans le même dossier que le site.',
     quizOk: 'Exactement ! La portée ne prouve pas la vérité. Vérifiez les sources et les preuves.',
     quizNo: 'Pas nécessairement. Les mentions « J’aime » montrent l’interaction, pas la qualité des preuves.'
+  },
+  it: {
+    explore: 'Esplora il tema →', open: 'Apri la lettura ↗', shortReading: 'Lettura breve',
+    langTag: 'it', loadError: 'Impossibile caricare il contenuto. Verifica che content.json si trovi nella stessa cartella del sito.',
+    quizOk: 'Esatto! La portata non prova la veridicità. Verifica fonti e prove.',
+    quizNo: 'Non necessariamente. I like mostrano l’interazione, non la qualità delle prove.'
+  },
+  de: {
+    explore: 'Thema entdecken →', open: 'Lesetext öffnen ↗', shortReading: 'Kurzer Lesetext',
+    langTag: 'de', loadError: 'Der Inhalt konnte nicht geladen werden. Prüfen Sie, ob sich content.json im selben Ordner wie die Website befindet.',
+    quizOk: 'Richtig! Reichweite beweist keine Wahrheit. Prüfen Sie Quellen und Belege.',
+    quizNo: 'Nicht unbedingt. Likes zeigen Interaktion, nicht die Qualität der Belege.'
   }
 };
 
@@ -216,7 +228,18 @@ function updateModalContent(item) {
 
   if (tag) tag.textContent = t.shortReading;
   if (title) title.textContent = getField(item, 'title');
-  if (text) text.textContent = getField(item, 'text');
+  if (!text) return;
+
+  // Temas com texto completo (campo *_full) são exibidos em blocos com título.
+  const full = getField(item, 'full');
+  if (full) {
+    text.innerHTML = full.split('\n\n').map((block) => {
+      const [heading, ...body] = block.split('\n');
+      return `<span class="modal-label">${escapeHTML(heading)}</span><span class="modal-block">${escapeHTML(body.join(' '))}</span>`;
+    }).join('');
+  } else {
+    text.textContent = getField(item, 'text');
+  }
 }
 
 function openModal(item) {
@@ -420,6 +443,40 @@ const quizContent = {
       { statement: 'La stigmatisation sociale peut rendre plus difficile la recherche et l’accès aux soins pour les personnes ayant des troubles de santé mentale.', truth: true,
         explanation: 'L’Organisation mondiale de la Santé identifie la stigmatisation liée aux troubles mentaux comme un obstacle à l’accès aux soins.' }
     ]
+  },
+  it: {
+    trueLabel: 'Vero', falseLabel: 'Falso', next: 'Prossima domanda', result: 'Vedi il risultato', restart: 'Rifai il quiz',
+    progress: (n) => `Domanda ${n} di 5`, score: (n) => `Risposte esatte: ${n}/5`, complete: 'Quiz completato!',
+    final: (n) => `Hai risposto correttamente a ${n} domande su 5.`, correct: 'Esatto!', incorrect: 'Non proprio.',
+    questions: [
+      { statement: 'Le persone autistiche possono avere differenze nella sensibilità a suoni, luci, odori o consistenze.', truth: true,
+        explanation: 'Il National Institute of Mental Health degli Stati Uniti spiega che le persone autistiche possono essere più o meno sensibili a stimoli come luce, suoni, vestiti e temperatura.' },
+      { statement: 'Un linguaggio chiaro, istruzioni brevi e una navigazione prevedibile possono rendere i contenuti digitali più accessibili alle persone con diverse esigenze cognitive e di apprendimento.', truth: true,
+        explanation: 'Il W3C raccomanda parole semplici, frasi brevi, istruzioni separate e strutture coerenti per facilitare la comprensione e la navigazione.' },
+      { statement: 'L’accessibilità fisica si riduce all’installazione di una rampa all’ingresso; porte, corridoi, trasporti e percorsi interni non ne fanno parte.', truth: false,
+        correction: 'L’accessibilità comprende anche percorsi privi di ostacoli, porte adeguate, la circolazione negli spazi, i trasporti e l’accesso a luoghi e servizi diversi.' },
+      { statement: 'La depressione è solo una tristezza passeggera e non può influire su sonno, energia o concentrazione.', truth: false,
+        correction: 'La depressione è diversa dai normali sbalzi d’umore e può comportare alterazioni del sonno, stanchezza e difficoltà di concentrazione.' },
+      { statement: 'Lo stigma sociale può rendere più difficile per le persone con disturbi mentali cercare e ricevere cure.', truth: true,
+        explanation: 'L’Organizzazione Mondiale della Sanità identifica lo stigma legato ai disturbi mentali come una delle barriere all’accesso alle cure.' }
+    ]
+  },
+  de: {
+    trueLabel: 'Wahr', falseLabel: 'Falsch', next: 'Nächste Frage', result: 'Ergebnis anzeigen', restart: 'Quiz wiederholen',
+    progress: (n) => `Frage ${n} von 5`, score: (n) => `Richtig: ${n}/5`, complete: 'Quiz abgeschlossen!',
+    final: (n) => `Sie haben ${n} von 5 Fragen richtig beantwortet.`, correct: 'Richtig!', incorrect: 'Nicht ganz.',
+    questions: [
+      { statement: 'Autistische Menschen können Unterschiede in der Empfindlichkeit gegenüber Geräuschen, Licht, Gerüchen oder Texturen haben.', truth: true,
+        explanation: 'Das US-amerikanische National Institute of Mental Health erklärt, dass autistische Menschen auf Reize wie Licht, Geräusche, Kleidung und Temperatur mehr oder weniger empfindlich reagieren können.' },
+      { statement: 'Klare Sprache, kurze Anleitungen und eine vorhersehbare Navigation können digitale Inhalte für Menschen mit unterschiedlichen kognitiven und Lernbedürfnissen zugänglicher machen.', truth: true,
+        explanation: 'Das W3C empfiehlt einfache Wörter, kurze Sätze, getrennte Anweisungen und konsistente Strukturen, um Verständnis und Navigation zu erleichtern.' },
+      { statement: 'Körperliche Barrierefreiheit bedeutet nur, am Eingang eine Rampe zu installieren; Türen, Flure, Verkehrsmittel und Wege im Inneren gehören nicht dazu.', truth: false,
+        correction: 'Barrierefreiheit umfasst auch hindernisfreie Wege, geeignete Türen, Bewegung innerhalb von Räumen, Verkehrsmittel und den Zugang zu verschiedenen Orten und Diensten.' },
+      { statement: 'Depression ist nur eine vorübergehende Traurigkeit und kann Schlaf, Energie oder Konzentration nicht beeinträchtigen.', truth: false,
+        correction: 'Depression unterscheidet sich von gewöhnlichen Stimmungsschwankungen und kann Schlafprobleme, Müdigkeit und Konzentrationsschwierigkeiten mit sich bringen.' },
+      { statement: 'Soziale Stigmatisierung kann es Menschen mit psychischen Erkrankungen erschweren, Hilfe zu suchen und zu erhalten.', truth: true,
+        explanation: 'Die Weltgesundheitsorganisation nennt die Stigmatisierung psychischer Störungen als eine der Barrieren beim Zugang zur Versorgung.' }
+    ]
   }
 };
 
@@ -537,10 +594,6 @@ $('#quizRestart')?.addEventListener('click', () => {
   renderQuiz();
 });
 
-// Inicialização: recupera preferências antes de carregar os cartões.
-loadPreferences();
-updateLang();
-loadContent();
 
 
 /* =================================
@@ -599,12 +652,30 @@ const colorVisionTexts = {
         deuteranopia: "Palette adaptée aux personnes atteintes de deutéranopie.",
         tritanopia: "Palette adaptée aux personnes atteintes de tritanopie.",
         achromatopsia: "Palette en niveaux de gris pour les personnes atteintes d'achromatopsie."
+    },
+
+    it: {
+        none: "Colori originali del sito.",
+        protanopia: "Palette adattata per persone con protanopia.",
+        deuteranopia: "Palette adattata per persone con deuteranopia.",
+        tritanopia: "Palette adattata per persone con tritanopia.",
+        achromatopsia: "Palette in scala di grigi per persone con acromatopsia."
+    },
+
+    de: {
+        none: "Originalfarben der Website.",
+        protanopia: "Angepasste Farbpalette für Menschen mit Protanopie.",
+        deuteranopia: "Angepasste Farbpalette für Menschen mit Deuteranopie.",
+        tritanopia: "Angepasste Farbpalette für Menschen mit Tritanopie.",
+        achromatopsia: "Graustufenpalette für Menschen mit Achromatopsie."
     }
 
 };
 
 // Atualiza a descrição conforme o idioma e o modo
 function updateColorVisionTexts() {
+
+    if (!colorVisionMode || !colorVisionDescription) return;
 
     const idiomaAtual = colorVisionTexts[lang]
         ? lang
@@ -625,24 +696,37 @@ function aplicarModoDaltonismo(modo) {
         modo
     );
 
-    colorVisionMode.value = modo;
+    if (colorVisionMode) colorVisionMode.value = modo;
 
-    localStorage.setItem("modoDaltonismo", modo);
+    try {
+        localStorage.setItem("modoDaltonismo", modo);
+    } catch (erro) {
+        console.warn("Não foi possível salvar o modo de cores:", erro);
+    }
 
     updateColorVisionTexts();
 
 }
 
 // Detecta a escolha do visitante
-colorVisionMode.addEventListener("change", function () {
+colorVisionMode?.addEventListener("change", function () {
 
     aplicarModoDaltonismo(colorVisionMode.value);
 
 });
 
 // Recupera a preferência salva
-const modoDaltonismoSalvo =
-    localStorage.getItem("modoDaltonismo") || "none";
+let modoDaltonismoSalvo = "none";
+
+try {
+    modoDaltonismoSalvo = localStorage.getItem("modoDaltonismo") || "none";
+} catch (erro) {
+    console.warn("Não foi possível ler o modo de cores salvo:", erro);
+}
+
+if (!colorVisionMode?.querySelector(`option[value="${modoDaltonismoSalvo}"]`)) {
+    modoDaltonismoSalvo = "none";
+}
 
 // Aplica a preferência ao carregar
 aplicarModoDaltonismo(modoDaltonismoSalvo);
@@ -697,3 +781,13 @@ document.addEventListener("keydown", function (event) {
     }
 
 });
+
+
+/* =================================
+   INICIALIZAÇÃO
+   (fica no fim do arquivo para que tudo acima já esteja declarado)
+================================= */
+
+loadPreferences();
+updateLang();
+loadContent();
