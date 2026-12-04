@@ -1,4 +1,4 @@
-TECH INCENTIVA (Tecnologia para Todos)
+Mundo Inclusivo (Tecnologia para Todos)
 
 Arquivos
 - index.html: estrutura do site
