@@ -4,38 +4,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Tech Incentiva: tecnologia, ciência, acessibilidade e inclusão digital.">
+  <meta name="description" content="Mundo Inclusivo: tecnologia, ciência, acessibilidade e inclusão digital.">
   <meta name="theme-color" content="#096bdb">
-  <title>Tech Incentiva</title>
+  <title>Mundo Inclusivo</title>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 
 <body>
   <a class="skip" href="#main" data-pt="Pular para o conteúdo" data-en="Skip to content" data-es="Saltar al contenido"
-    data-zh="跳至内容" data-hi="सामग्री पर जाएं" data-fr="Aller au contenu" data-it="Salta al contenuto"
-    data-de="Zum Inhalt springen">Pular para o conteúdo</a>
+    data-zh="跳至内容" data-hi="सामग्री पर जाएं" data-fr="Aller au contenu" data-it="Salta al contenuto" data-de="Zum Inhalt springen">Pular para o conteúdo</a>
 
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="#top" aria-label="Tech Incentiva">
+      <a class="brand" href="#top" aria-label="Mundo Inclusivo">
         <span class="brand-mark">T+</span>
         <span>
-          <strong data-pt="Mundo Inclusivo" data-en="Inclusive World" data-es="Mundo Inclusivo" data-zh="包容世界"
-            data-hi="समावेशी दुनिया" data-fr="Monde Inclusif" data-it="Mondo Inclusivo" data-de="Inklusive Welt">Mundo
-            Inclusivo</strong>
+          <strong>Mundo Inclusivo</strong>
           <small data-pt="Ciência, acessibilidade e inclusão" data-en="Science, accessibility and inclusion"
             data-es="Ciencia, accesibilidad e inclusión" data-zh="科学、无障碍与包容" data-hi="विज्ञान, सुगम्यता और समावेशन"
-            data-fr="Science, accessibilité et inclusion" data-it="Scienza, accessibilità e inclusione"
-            data-de="Wissenschaft, Barrierefreiheit und Inklusion">Ciência, acessibilidade e inclusão</small>
+            data-fr="Science, accessibilité et inclusion" data-it="Scienza, accessibilità e inclusione" data-de="Wissenschaft, Barrierefreiheit und Inklusion">Ciência, acessibilidade e inclusão</small>
         </span>
       </a>
       <nav id="mainNav" aria-label="Navegação principal">
         <a href="#inclusao" data-pt="Inclusão" data-en="Inclusion" data-es="Inclusión" data-zh="包容" data-hi="समावेशन"
           data-fr="Inclusion" data-it="Inclusione" data-de="Inklusion">Inclusão</a>
         <a href="#artigo" data-pt="Ciência e redes" data-en="Science & social media" data-es="Ciencia y redes"
-          data-zh="科学与社交媒体" data-hi="विज्ञान और सोशल मीडिया" data-fr="Science et réseaux"
-          data-it="Scienza e social media" data-de="Wissenschaft und soziale Medien">Ciência e redes</a>
+          data-zh="科学与社交媒体" data-hi="विज्ञान और सोशल मीडिया" data-fr="Science et réseaux" data-it="Scienza e social media" data-de="Wissenschaft und soziale Medien">Ciência e redes</a>
         <a href="#quiz" data-pt="Quiz" data-en="Quiz" data-es="Cuestionario" data-zh="测验" data-hi="प्रश्नोत्तरी"
           data-fr="Quiz" data-it="Quiz" data-de="Quiz">Quiz</a>
       </nav>
@@ -66,8 +61,7 @@
           <div id="accessibilityPanel" class="accessibility-panel" hidden>
 
             <h3 data-pt="Opções de acessibilidade" data-en="Accessibility options" data-es="Opciones de accesibilidad"
-              data-zh="无障碍选项" data-hi="सुगम्यता विकल्प" data-fr="Options d’accessibilité"
-              data-it="Opzioni di accessibilità" data-de="Optionen zur Barrierefreiheit">
+              data-zh="无障碍选项" data-hi="सुगम्यता विकल्प" data-fr="Options d’accessibilité" data-it="Opzioni di accessibilità" data-de="Optionen zur Barrierefreiheit">
               Opções de acessibilidade
             </h3>
 
@@ -92,6 +86,17 @@
                 </button>
 
               </div>
+
+              <!-- Visualizador do tamanho do texto -->
+              <div id="fontMeter" class="font-meter" role="meter" aria-label="Tamanho do texto" aria-valuemin="80"
+                aria-valuemax="150" aria-valuenow="100" aria-valuetext="100%">
+                <div id="fontSteps" class="font-steps" aria-hidden="true"></div>
+                <div class="font-meter-labels" aria-hidden="true">
+                  <span>80%</span>
+                  <strong id="fontValue">100%</strong>
+                  <span>150%</span>
+                </div>
+              </div>
             </div>
 
             <!-- Alto contraste -->
@@ -104,8 +109,7 @@
 
               <button id="contrast" class="tool contrast-button" type="button" aria-pressed="false"
                 data-pt="Ativar alto contraste" data-en="Enable high contrast" data-es="Activar alto contraste"
-                data-zh="启用高对比度" data-hi="उच्च कंट्रास्ट चालू करें" data-fr="Activer le contraste élevé"
-                data-it="Attiva l’alto contrasto" data-de="Hohen Kontrast aktivieren">
+                data-zh="启用高对比度" data-hi="उच्च कंट्रास्ट चालू करें" data-fr="Activer le contraste élevé" data-it="Attiva l’alto contrasto" data-de="Hohen Kontrast aktivieren">
                 Ativar alto contraste
               </button>
 
@@ -128,8 +132,7 @@
                 </option>
 
                 <option value="protanopia" data-pt="Protanopia (vermelho)" data-en="Protanopia (red)"
-                  data-es="Protanopia (rojo)" data-zh="红色盲" data-hi="प्रोटैनोपिया (लाल)" data-fr="Protanopie (rouge)"
-                  data-it="Protanopia (rosso)" data-de="Protanopie (Rot)">
+                  data-es="Protanopia (rojo)" data-zh="红色盲" data-hi="प्रोटैनोपिया (लाल)" data-fr="Protanopie (rouge)" data-it="Protanopia (rosso)" data-de="Protanopie (Rot)">
                   Protanopia (vermelho)
                 </option>
 
@@ -140,15 +143,13 @@
                 </option>
 
                 <option value="tritanopia" data-pt="Tritanopia (azul)" data-en="Tritanopia (blue)"
-                  data-es="Tritanopia (azul)" data-zh="蓝黄色盲" data-hi="ट्राइटैनोपिया (नीला)" data-fr="Tritanopie (bleu)"
-                  data-it="Tritanopia (blu)" data-de="Tritanopie (Blau)">
+                  data-es="Tritanopia (azul)" data-zh="蓝黄色盲" data-hi="ट्राइटैनोपिया (नीला)" data-fr="Tritanopie (bleu)" data-it="Tritanopia (blu)" data-de="Tritanopie (Blau)">
                   Tritanopia (azul)
                 </option>
 
                 <option value="achromatopsia" data-pt="Acromatopsia (sem cores)" data-en="Achromatopsia (no colors)"
                   data-es="Acromatopsia (sin colores)" data-zh="全色盲（无颜色）" data-hi="अक्रोमैटोप्सिया (बिना रंग)"
-                  data-fr="Achromatopsie (sans couleurs)" data-it="Acromatopsia (senza colori)"
-                  data-de="Achromatopsie (keine Farben)">
+                  data-fr="Achromatopsie (sans couleurs)" data-it="Acromatopsia (senza colori)" data-de="Achromatopsie (keine Farben)">
                   Acromatopsia (sem cores)
                 </option>
 
@@ -172,15 +173,12 @@
         <div class="hero-copy">
           <p class="eyebrow" data-pt="UM FUTURO MAIS ACESSÍVEL" data-en="A MORE ACCESSIBLE FUTURE"
             data-es="UN FUTURO MÁS ACCESIBLE" data-zh="更无障碍的未来" data-hi="एक अधिक सुगम भविष्य"
-            data-fr="UN AVENIR PLUS ACCESSIBLE" data-it="UN FUTURO PIÙ ACCESSIBILE"
-            data-de="EINE BARRIEREFREIERE ZUKUNFT">UM FUTURO MAIS ACESSÍVEL</p>
+            data-fr="UN AVENIR PLUS ACCESSIBLE" data-it="UN FUTURO PIÙ ACCESSIBILE" data-de="EINE BARRIEREFREIERE ZUKUNFT">UM FUTURO MAIS ACESSÍVEL</p>
           <h1 data-pt="A tecnologia deve <em>aproximar</em> pessoas."
             data-en="Technology should <em>bring people together</em>."
             data-es="La tecnología debe <em>acercar</em> a las personas." data-zh="科技应该<em>拉近</em>人与人的距离。"
             data-hi="प्रौद्योगिकी को लोगों को <em>करीब लाना</em> चाहिए।"
-            data-fr="La technologie doit <em>rapprocher</em> les gens."
-            data-it="La tecnologia deve <em>avvicinare</em> le persone."
-            data-de="Technologie soll Menschen <em>zusammenbringen</em>.">A tecnologia deve <em>aproximar</em> pessoas.
+            data-fr="La technologie doit <em>rapprocher</em> les gens." data-it="La tecnologia deve <em>avvicinare</em> le persone." data-de="Technologie soll Menschen <em>zusammenbringen</em>.">A tecnologia deve <em>aproximar</em> pessoas.
           </h1>
           <p class="lead"
             data-pt="Conheça como ciência, inovação e inclusão digital podem abrir caminhos para uma sociedade com mais oportunidades."
@@ -188,20 +186,16 @@
             data-es="Descubre cómo la ciencia, la innovación y la inclusión digital pueden abrir caminos hacia una sociedad con más oportunidades."
             data-zh="了解科学、创新和数字包容如何为每个人创造更多机会。"
             data-hi="जानें कि कैसे विज्ञान, नवाचार और डिजिटल समावेशन सभी के लिए अधिक अवसर पैदा कर सकते हैं।"
-            data-fr="Découvrez comment la science, l'innovation et l'inclusion numérique peuvent créer plus d'opportunités pour tous."
-            data-it="Scopri come scienza, innovazione e inclusione digitale possono aprire la strada a una società con più opportunità."
-            data-de="Entdecken Sie, wie Wissenschaft, Innovation und digitale Inklusion den Weg zu einer Gesellschaft mit mehr Chancen eröffnen können.">
+            data-fr="Découvrez comment la science, l'innovation et l'inclusion numérique peuvent créer plus d'opportunités pour tous." data-it="Scopri come scienza, innovazione e inclusione digitale possono aprire la strada a una società con più opportunità." data-de="Entdecken Sie, wie Wissenschaft, Innovation und digitale Inklusion den Weg zu einer Gesellschaft mit mehr Chancen eröffnen können.">
             Conheça como ciência, inovação e inclusão digital podem abrir caminhos para uma sociedade com mais
             oportunidades.</p>
           <div class="hero-actions">
             <a class="btn primary" href="#inclusao" data-pt="Explorar inclusão" data-en="Explore inclusion"
-              data-es="Explorar inclusión" data-zh="探索包容" data-hi="समावेशन देखें" data-fr="Explorer l'inclusion"
-              data-it="Esplora l’inclusione" data-de="Inklusion entdecken">Explorar inclusão</a>
+              data-es="Explorar inclusión" data-zh="探索包容" data-hi="समावेशन देखें"
+              data-fr="Explorer l'inclusion" data-it="Esplora l’inclusione" data-de="Inklusion entdecken">Explorar inclusão</a>
             <a class="btn ghost" href="#artigo" data-pt="Ler sobre redes e ciência ↓"
               data-en="Read about social media & science ↓" data-es="Leer sobre redes y ciencia ↓" data-zh="阅读关于社交与科学 ↓"
-              data-hi="सोशल मीडिया और विज्ञान पढ़ें ↓" data-fr="Lire sur les réseaux et la science ↓"
-              data-it="Leggi di social media e scienza ↓" data-de="Mehr zu sozialen Medien und Wissenschaft ↓">Ler sobre
-              redes e
+              data-hi="सोशल मीडिया और विज्ञान पढ़ें ↓" data-fr="Lire sur les réseaux et la science ↓" data-it="Leggi di social media e scienza ↓" data-de="Mehr zu sozialen Medien und Wissenschaft ↓">Ler sobre redes e
               ciência ↓</a>
           </div>
           <div class="hero-note"><span class="dot"></span><span
@@ -209,10 +203,7 @@
               data-en="Clear information. Accessible tools. Knowledge for everyone."
               data-es="Información clara. Recursos accesibles. Conocimiento para todos." data-zh="清晰的信息。无障碍工具。人人共享的知识。"
               data-hi="स्पष्ट जानकारी। सुगम संसाधन। सभी के लिए ज्ञान।"
-              data-fr="Information claire. Outils accessibles. Savoir pour tous."
-              data-it="Informazioni chiare. Risorse accessibili. Conoscenza per tutti."
-              data-de="Klare Informationen. Barrierefreie Angebote. Wissen für alle.">Informação clara. Recursos
-              acessíveis.
+              data-fr="Information claire. Outils accessibles. Savoir pour tous." data-it="Informazioni chiare. Risorse accessibili. Conoscenza per tutti." data-de="Klare Informationen. Barrierefreie Angebote. Wissen für alle.">Informação clara. Recursos acessíveis.
               Conhecimento para todos.</span></div>
         </div>
         <div class="hero-visual">
@@ -222,12 +213,10 @@
           <div class="floating-card"><span class="float-icon">✦</span>
             <div><strong data-pt="Acesso é oportunidade" data-en="Access means opportunity"
                 data-es="El acceso es oportunidad" data-zh="无障碍意味着机会" data-hi="पहुंच ही अवसर है"
-                data-fr="L'accès est une opportunité" data-it="L’accesso è opportunità"
-                data-de="Zugang bedeutet Chancen">Acesso é oportunidade</strong><small
+                data-fr="L'accès est une opportunité" data-it="L’accesso è opportunità" data-de="Zugang bedeutet Chancen">Acesso é oportunidade</strong><small
                 data-pt="Tecnologia feita para incluir" data-en="Technology designed to include"
                 data-es="Tecnología diseñada para incluir" data-zh="为包容而设计的科技" data-hi="समावेशन के लिए बनी तकनीक"
-                data-fr="Une technologie conçue pour inclure" data-it="Tecnologia pensata per includere"
-                data-de="Technologie, die auf Inklusion ausgelegt ist">Tecnologia feita para incluir</small></div>
+                data-fr="Une technologie conçue pour inclure" data-it="Tecnologia pensata per includere" data-de="Technologie, die auf Inklusion ausgelegt ist">Tecnologia feita para incluir</small></div>
           </div>
         </div>
       </div>
@@ -236,38 +225,30 @@
     <section class="intro-strip">
       <div class="wrap strip-grid">
         <div><span class="strip-number">01</span><strong data-pt="Tecnologia assistiva" data-en="Assistive technology"
-            data-es="Tecnología de asistencia" data-zh="辅助技术" data-hi="सहायक तकनीक" data-fr="Technologie d'assistance"
-            data-it="Tecnologia assistiva" data-de="Assistive Technologie">Tecnologia assistiva</strong>
+            data-es="Tecnología de asistencia" data-zh="辅助技术" data-hi="सहायक तकनीक"
+            data-fr="Technologie d'assistance" data-it="Tecnologia assistiva" data-de="Assistive Technologie">Tecnologia assistiva</strong>
           <p data-pt="Ferramentas que ampliam autonomia." data-en="Tools that support independence."
             data-es="Herramientas que amplían la autonomía." data-zh="增强自主性的工具。"
-            data-hi="ऐसे उपकरण जो आत्मनिर्भरता बढ़ाते हैं。" data-fr="Des outils qui renforcent l'autonomie."
-            data-it="Strumenti che ampliano l’autonomia." data-de="Hilfsmittel, die Selbstständigkeit fördern.">
-            Ferramentas
+            data-hi="ऐसे उपकरण जो आत्मनिर्भरता बढ़ाते हैं。" data-fr="Des outils qui renforcent l'autonomie." data-it="Strumenti che ampliano l’autonomia." data-de="Hilfsmittel, die Selbstständigkeit fördern.">Ferramentas
             que ampliam autonomia.</p>
         </div>
         <div><span class="strip-number">02</span><strong data-pt="Acessibilidade digital"
             data-en="Digital accessibility" data-es="Accesibilidad digital" data-zh="数字无障碍" data-hi="डिजिटल सुगम्यता"
-            data-fr="Accessibilité numérique" data-it="Accessibilità digitale"
-            data-de="Digitale Barrierefreiheit">Acessibilidade digital</strong>
+            data-fr="Accessibilité numérique" data-it="Accessibilità digitale" data-de="Digitale Barrierefreiheit">Acessibilidade digital</strong>
           <p data-pt="Experiências que acolhem diferentes usuários." data-en="Experiences that welcome different users."
             data-es="Experiencias que acogen a diferentes usuarios." data-zh="欢迎不同用户的体验。"
             data-hi="विभिन्न उपयोगकर्ताओं का स्वागत करने वाले अनुभव।"
-            data-fr="Des expériences qui accueillent différents utilisateurs."
-            data-it="Esperienze che accolgono utenti diversi."
-            data-de="Angebote, die unterschiedliche Nutzerinnen und Nutzer willkommen heißen.">Experiências que acolhem
-            diferentes
+            data-fr="Des expériences qui accueillent différents utilisateurs." data-it="Esperienze che accolgono utenti diversi." data-de="Angebote, die unterschiedliche Nutzerinnen und Nutzer willkommen heißen.">Experiências que acolhem diferentes
             usuários.</p>
         </div>
         <div><span class="strip-number">03</span><strong data-pt="Conhecimento confiável" data-en="Reliable knowledge"
-            data-es="Conocimiento confiable" data-zh="可靠的知识" data-hi="विश्वसनीय ज्ञान" data-fr="Connaissance fiable"
-            data-it="Conoscenza affidabile" data-de="Verlässliches Wissen">Conhecimento confiável</strong>
+            data-es="Conocimiento confiable" data-zh="可靠的知识" data-hi="विश्वसनीय ज्ञान"
+            data-fr="Connaissance fiable" data-it="Conoscenza affidabile" data-de="Verlässliches Wissen">Conhecimento confiável</strong>
           <p data-pt="Ciência e pensamento crítico no cotidiano."
             data-en="Science and critical thinking in everyday life."
             data-es="Ciencia y pensamiento crítico en la vida cotidiana." data-zh="日常生活中的科学与批判性思维。"
             data-hi="रोजमर्रा की जिंदगी में विज्ञान और आलोचनात्मक सोच।"
-            data-fr="Science et esprit critique au quotidien."
-            data-it="Scienza e pensiero critico nella vita quotidiana."
-            data-de="Wissenschaft und kritisches Denken im Alltag.">Ciência e pensamento crítico no cotidiano.</p>
+            data-fr="Science et esprit critique au quotidien." data-it="Scienza e pensiero critico nella vita quotidiana." data-de="Wissenschaft und kritisches Denken im Alltag.">Ciência e pensamento crítico no cotidiano.</p>
         </div>
       </div>
     </section>
@@ -278,12 +259,10 @@
           <div>
             <p class="eyebrow" data-pt="TECNOLOGIA E SOCIEDADE" data-en="TECHNOLOGY & SOCIETY"
               data-es="TECNOLOGÍA Y SOCIEDAD" data-zh="科技与社会" data-hi="प्रौद्योगिकी और समाज"
-              data-fr="TECHNOLOGIE ET SOCIÉTÉ" data-it="TECNOLOGIA E SOCIETÀ" data-de="TECHNOLOGIE UND GESELLSCHAFT">
-              TECNOLOGIA E SOCIEDADE</p>
+              data-fr="TECHNOLOGIE ET SOCIÉTÉ" data-it="TECNOLOGIA E SOCIETÀ" data-de="TECHNOLOGIE UND GESELLSCHAFT">TECNOLOGIA E SOCIEDADE</p>
             <h2 data-pt="Inclusão começa no <em>acesso</em>." data-en="Inclusion begins with <em>access</em>."
               data-es="La inclusión comienza en el <em>acceso</em>." data-zh="包容始于<em>无障碍访问</em>。"
-              data-hi="समावेशन <em>पहुंच</em> से शुरू होता है।" data-fr="L'inclusion commence par l'<em>accès</em>."
-              data-it="L’inclusione inizia dall’<em>accesso</em>." data-de="Inklusion beginnt beim <em>Zugang</em>.">
+              data-hi="समावेशन <em>पहुंच</em> से शुरू होता है।" data-fr="L'inclusion commence par l'<em>accès</em>." data-it="L’inclusione inizia dall’<em>accesso</em>." data-de="Inklusion beginnt beim <em>Zugang</em>.">
               Inclusão começa no <em>acesso</em>.</h2>
           </div>
           <p data-pt="Explore temas que mostram como a tecnologia pode reduzir barreiras e ampliar participação."
@@ -291,10 +270,7 @@
             data-es="Explora temas que muestran cómo la tecnología puede reducir barreras y ampliar la participación."
             data-zh="探索展示科技如何减少障碍并扩大参与的主题。"
             data-hi="उन विषयों का अन्वेषण करें जो दिखाते हैं कि तकनीक कैसे बाधाओं को कम कर सकती है।"
-            data-fr="Explorez des thèmes montrant comment la technologie peut réduire les barrières."
-            data-it="Esplora temi che mostrano come la tecnologia possa ridurre le barriere e ampliare la partecipazione."
-            data-de="Entdecken Sie Themen, die zeigen, wie Technologie Barrieren abbauen und Teilhabe erweitern kann.">
-            Explore temas que
+            data-fr="Explorez des thèmes montrant comment la technologie peut réduire les barrières." data-it="Esplora temi che mostrano come la tecnologia possa ridurre le barriere e ampliare la partecipazione." data-de="Entdecken Sie Themen, die zeigen, wie Technologie Barrieren abbauen und Teilhabe erweitern kann.">Explore temas que
             mostram como a tecnologia pode reduzir barreiras e ampliar participação.</p>
         </div>
         <div id="inclusionGrid" class="topic-grid"></div>
@@ -306,15 +282,12 @@
         <div class="section-head">
           <div>
             <p class="eyebrow" data-pt="LEITURA EM DESTAQUE" data-en="FEATURED READING" data-es="LECTURA DESTACADA"
-              data-zh="精选阅读" data-hi="विशेष पठन" data-fr="LECTURE À LA UNE" data-it="LETTURA IN EVIDENZA"
-              data-de="AUSGEWÄHLTE LEKTÜRE">LEITURA EM DESTAQUE</p>
+              data-zh="精选阅读" data-hi="विशेष पठन" data-fr="LECTURE À LA UNE" data-it="LETTURA IN EVIDENZA" data-de="AUSGEWÄHLTE LEKTÜRE">LEITURA EM DESTAQUE</p>
             <h2 data-pt="Redes sociais, IA e o <em>conhecimento científico</em>."
               data-en="Social media, AI and <em>scientific knowledge</em>."
               data-es="Redes sociales, IA y el <em>conocimiento científico</em>." data-zh="社交媒体、人工智能与<em>科学知识</em>。"
               data-hi="सोशल मीडिया, एआई और <em>वैज्ञानिक ज्ञान</em>।"
-              data-fr="Réseaux sociaux, IA et <em>connaissance scientifique</em>."
-              data-it="Social media, IA e <em>conoscenza scientifica</em>."
-              data-de="Soziale Medien, KI und <em>wissenschaftliches Wissen</em>.">Redes sociais, IA e o
+              data-fr="Réseaux sociaux, IA et <em>connaissance scientifique</em>." data-it="Social media, IA e <em>conoscenza scientifica</em>." data-de="Soziale Medien, KI und <em>wissenschaftliches Wissen</em>.">Redes sociais, IA e o
               <em>conhecimento científico</em>.
             </h2>
           </div>
@@ -323,10 +296,7 @@
             data-es="El contenido del proyecto se dividió en lecturas cortas. Elige un tema para abrir el texto."
             data-zh="项目内容分为简短的阅读材料。选择一个主题以打开文本。"
             data-hi="परियोजना की सामग्री को छोटे लेखों में विभाजित किया गया है। पाठ खोलने के लिए एक विषय चुनें।"
-            data-fr="Le contenu du projet est divisé en lectures courtes. Choisissez un thème pour ouvrir le texte."
-            data-it="Il contenuto del progetto è suddiviso in brevi letture. Scegli un tema per aprire il testo."
-            data-de="Der Projektinhalt ist in kurze Lesetexte unterteilt. Wählen Sie ein Thema, um den Text zu öffnen.">
-            O
+            data-fr="Le contenu du projet est divisé en lectures courtes. Choisissez un thème pour ouvrir le texte." data-it="Il contenuto del progetto è suddiviso in brevi letture. Scegli un tema per aprire il testo." data-de="Der Projektinhalt ist in kurze Lesetexte unterteilt. Wählen Sie ein Thema, um den Text zu öffnen.">O
             conteúdo do projeto foi dividido em leituras curtas. Escolha um tema para abrir o texto.</p>
         </div>
         <div class="article-intro"><img
@@ -336,18 +306,14 @@
               data-hi="10 विषय" data-fr="10 thèmes" data-it="10 temi" data-de="10 Themen">10 temas</span>
             <h3 data-pt="Uma visão crítica, sem simplificar demais" data-en="A critical view without oversimplifying"
               data-es="Una visión crítica, sin simplificar demasiado" data-zh="批判性的视角，不过度简化"
-              data-hi="एक आलोचनात्मक दृष्टिकोण, बिना अतिसरलीकरण के" data-fr="Une vision critique, sans trop simplifier"
-              data-it="Uno sguardo critico, senza semplificare troppo"
-              data-de="Ein kritischer Blick ohne unzulässige Vereinfachung">
+              data-hi="एक आलोचनात्मक दृष्टिकोण, बिना अतिसरलीकरण के" data-fr="Une vision critique, sans trop simplifier" data-it="Uno sguardo critico, senza semplificare troppo" data-de="Ein kritischer Blick ohne unzulässige Vereinfachung">
               Uma visão crítica, sem simplificar demais</h3>
             <p data-pt="O texto não afirma que a tecnologia é apenas boa ou ruim. Ele analisa como comportamento humano, algoritmos, interesses econômicos, IA, cultura e política se relacionam."
               data-en="The text does not claim technology is simply good or bad. It examines how human behavior, algorithms, economic interests, AI, culture and politics interact."
               data-es="El texto no afirma que la tecnología sea solo buena o mala. Analiza cómo se relacionan el comportamiento humano, los algoritmos, los intereses económicos, la IA, la cultura y la política."
               data-zh="文本并不认为科技只是好或坏，而是分析人类行为、算法、经济利益、人工智能、文化和政治如何相互作用。"
               data-hi="यह पाठ यह दावा नहीं करता कि तकनीक केवल अच्छी या बुरी है। यह विश्लेषण करता है कि मानव व्यवहार, एल्गोरिदम, आर्थिक हित, एआई, संस्कृति और राजनीति कैसे जुड़ते हैं।"
-              data-fr="Le texte n'affirme pas que la technologie est simplement bonne ou mauvaise. Il analyse comment le comportement humain, les algorithmes, l'IA, la culture et la politique interagissent."
-              data-it="Il testo non afferma che la tecnologia sia solo buona o cattiva. Analizza come comportamento umano, algoritmi, interessi economici, IA, cultura e politica si relazionano."
-              data-de="Der Text behauptet nicht, Technologie sei einfach gut oder schlecht. Er untersucht, wie menschliches Verhalten, Algorithmen, wirtschaftliche Interessen, KI, Kultur und Politik zusammenwirken.">
+              data-fr="Le texte n'affirme pas que la technologie est simplement bonne ou mauvaise. Il analyse comment le comportement humain, les algorithmes, l'IA, la culture et la politique interagissent." data-it="Il testo non afferma che la tecnologia sia solo buona o cattiva. Analizza come comportamento umano, algoritmi, interessi economici, IA, cultura e politica si relazionano." data-de="Der Text behauptet nicht, Technologie sei einfach gut oder schlecht. Er untersucht, wie menschliches Verhalten, Algorithmen, wirtschaftliche Interessen, KI, Kultur und Politik zusammenwirken.">
               O texto não afirma que a tecnologia é apenas boa ou ruim. Ele analisa como comportamento humano,
               algoritmos, interesses econômicos, IA, cultura e política se relacionam.</p>
           </div>
@@ -360,20 +326,16 @@
       <div class="wrap quiz-card">
         <div>
           <p class="eyebrow" data-pt="APRENDA E TESTE" data-en="LEARN & TEST" data-es="APRENDE Y PONTE A PRUEBA"
-            data-zh="学习与测试" data-hi="सीखें और परखें" data-fr="APPRENEZ ET TESTEZ" data-it="IMPARA E METTITI ALLA PROVA"
-            data-de="LERNEN UND TESTEN">APRENDA E TESTE</p>
+            data-zh="学习与测试" data-hi="सीखें और परखें" data-fr="APPRENEZ ET TESTEZ" data-it="IMPARA E METTITI ALLA PROVA" data-de="LERNEN UND TESTEN">APRENDA E TESTE</p>
           <h2 data-pt="Acessibilidade: mito ou verdade?" data-en="Accessibility: myth or fact?"
             data-es="Accesibilidad: ¿mito o realidad?" data-zh="无障碍：误区还是事实？" data-hi="सुगम्यता: मिथक या तथ्य?"
-            data-fr="Accessibilité : mythe ou réalité ?" data-it="Accessibilità: mito o verità?"
-            data-de="Barrierefreiheit: Mythos oder Wahrheit?">Acessibilidade: mito ou verdade?</h2>
+            data-fr="Accessibilité : mythe ou réalité ?" data-it="Accessibilità: mito o verità?" data-de="Barrierefreiheit: Mythos oder Wahrheit?">Acessibilidade: mito ou verdade?</h2>
           <p data-pt="Teste seus conhecimentos sobre neurodivergência, deficiência física e condições de saúde mental. São cinco afirmações de verdadeiro ou falso."
             data-en="Test your knowledge about neurodivergence, physical disability and mental health conditions. There are five true-or-false statements."
             data-es="Pon a prueba tus conocimientos sobre neurodivergencia, discapacidad física y condiciones de salud mental. Son cinco afirmaciones de verdadero o falso."
             data-zh="测试你对神经多样性、肢体残障和心理健康状况的了解。共有五道判断题。"
             data-hi="न्यूरोडाइवर्सिटी, शारीरिक दिव्यांगता और मानसिक स्वास्थ्य स्थितियों के बारे में अपना ज्ञान परखें। पाँच सही या गलत कथन हैं।"
-            data-fr="Testez vos connaissances sur la neurodivergence, le handicap physique et les troubles de santé mentale. Cinq affirmations à juger."
-            data-it="Metti alla prova le tue conoscenze su neurodivergenza, disabilità fisica e condizioni di salute mentale. Sono cinque affermazioni vero o falso."
-            data-de="Testen Sie Ihr Wissen über Neurodivergenz, körperliche Behinderung und psychische Erkrankungen. Es sind fünf Aussagen, die Sie als wahr oder falsch einstufen.">
+            data-fr="Testez vos connaissances sur la neurodivergence, le handicap physique et les troubles de santé mentale. Cinq affirmations à juger." data-it="Metti alla prova le tue conoscenze su neurodivergenza, disabilità fisica e condizioni di salute mentale. Sono cinque affermazioni vero o falso." data-de="Testen Sie Ihr Wissen über Neurodivergenz, körperliche Behinderung und psychische Erkrankungen. Es sind fünf Aussagen, die Sie als wahr oder falsch einstufen.">
             Teste seus conhecimentos sobre neurodivergência, deficiência física e condições de saúde mental. São cinco
             afirmações de verdadeiro ou falso.</p>
         </div>
@@ -382,8 +344,7 @@
           <div class="quiz-topline">
             <span id="quizProgress" class="quiz-progress" aria-live="polite">Pergunta 1 de 5</span>
             <span class="quiz-type" data-pt="VERDADEIRO OU FALSO" data-en="TRUE OR FALSE" data-es="VERDADERO O FALSO"
-              data-zh="判断题" data-hi="सही या गलत" data-fr="VRAI OU FAUX" data-it="VERO O FALSO"
-              data-de="WAHR ODER FALSCH">VERDADEIRO OU FALSO</span>
+              data-zh="判断题" data-hi="सही या गलत" data-fr="VRAI OU FAUX" data-it="VERO O FALSO" data-de="WAHR ODER FALSCH">VERDADEIRO OU FALSO</span>
           </div>
           <div class="quiz-progress-track" aria-hidden="true"><span id="quizProgressBar"></span></div>
           <p id="quizQuestion" class="quiz-question">Pessoas autistas podem apresentar diferenças na sensibilidade a
@@ -403,24 +364,22 @@
       <div class="wrap quiz-sources">
         <p data-pt="Conteúdo baseado em materiais de referência:" data-en="Content based on these reference sources:"
           data-es="Contenido basado en estas fuentes de referencia:" data-zh="内容参考以下资料："
-          data-hi="सामग्री इन संदर्भ स्रोतों पर आधारित है:" data-fr="Contenu basé sur ces sources de référence :"
-          data-it="Contenuto basato su materiali di riferimento:"
-          data-de="Inhalt auf Grundlage von Referenzmaterialien:">
+          data-hi="सामग्री इन संदर्भ स्रोतों पर आधारित है:" data-fr="Contenu basé sur ces sources de référence :" data-it="Contenuto basato su materiali di riferimento:" data-de="Inhalt auf Grundlage von Referenzmaterialien:">
           Conteúdo baseado em materiais de referência:</p>
         <ul>
           <li><a href="https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder" target="_blank"
-              rel="noopener noreferrer">National Institute of Mental Health — Autismo</a></li>
+              rel="noopener noreferrer" data-pt="National Institute of Mental Health — Autismo" data-en="National Institute of Mental Health — Autism" data-es="National Institute of Mental Health — Autismo" data-zh="美国国家心理健康研究所 — 自闭症" data-hi="नेशनल इंस्टीट्यूट ऑफ़ मेंटल हेल्थ — ऑटिज़्म" data-fr="National Institute of Mental Health — Autisme" data-it="National Institute of Mental Health — Autismo" data-de="National Institute of Mental Health — Autismus">National Institute of Mental Health — Autismo</a></li>
           <li><a href="https://www.w3.org/WAI/WCAG2/supplemental/objectives/o3-clear-content/" target="_blank"
-              rel="noopener noreferrer">W3C — Conteúdo claro e compreensível</a></li>
+              rel="noopener noreferrer" data-pt="W3C — Conteúdo claro e compreensível" data-en="W3C — Clear and understandable content" data-es="W3C — Contenido claro y comprensible" data-zh="W3C — 清晰易懂的内容" data-hi="W3C — स्पष्ट और समझने योग्य सामग्री" data-fr="W3C — Contenu clair et compréhensible" data-it="W3C — Contenuti chiari e comprensibili" data-de="W3C — Klare und verständliche Inhalte">W3C — Conteúdo claro e compreensível</a></li>
           <li><a
               href="https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-9-%20accessibility.html"
-              target="_blank" rel="noopener noreferrer">ONU — Artigo 9: Acessibilidade</a></li>
+              target="_blank" rel="noopener noreferrer" data-pt="ONU — Artigo 9: Acessibilidade" data-en="UN — Article 9: Accessibility" data-es="ONU — Artículo 9: Accesibilidad" data-zh="联合国 — 第9条：无障碍" data-hi="संयुक्त राष्ट्र — अनुच्छेद 9: सुगम्यता" data-fr="ONU — Article 9 : Accessibilité" data-it="ONU — Articolo 9: Accessibilità" data-de="UNO — Artikel 9: Zugänglichkeit">ONU — Artigo 9: Acessibilidade</a></li>
           <li><a href="https://iris.who.int/bitstream/handle/10665/336857/9789290618928-eng.pdf" target="_blank"
-              rel="noopener noreferrer">OMS — Lista de verificação de acessibilidade física</a></li>
+              rel="noopener noreferrer" data-pt="OMS — Lista de verificação de acessibilidade física" data-en="WHO — Physical accessibility checklist" data-es="OMS — Lista de verificación de accesibilidad física" data-zh="世界卫生组织 — 实体无障碍检查清单" data-hi="विश्व स्वास्थ्य संगठन — भौतिक सुगम्यता जाँच-सूची" data-fr="OMS — Liste de contrôle de l’accessibilité physique" data-it="OMS — Lista di controllo dell’accessibilità fisica" data-de="WHO — Checkliste zur physischen Barrierefreiheit">OMS — Lista de verificação de acessibilidade física</a></li>
           <li><a href="https://www.who.int/news-room/fact-sheets/detail/depression" target="_blank"
-              rel="noopener noreferrer">OMS — Depressão</a></li>
+              rel="noopener noreferrer" data-pt="OMS — Depressão" data-en="WHO — Depression" data-es="OMS — Depresión" data-zh="世界卫生组织 — 抑郁症" data-hi="विश्व स्वास्थ्य संगठन — अवसाद" data-fr="OMS — Dépression" data-it="OMS — Depressione" data-de="WHO — Depression">OMS — Depressão</a></li>
           <li><a href="https://www.who.int/news-room/fact-sheets/detail/mental-disorders" target="_blank"
-              rel="noopener noreferrer">OMS — Transtornos mentais e estigma</a></li>
+              rel="noopener noreferrer" data-pt="OMS — Transtornos mentais e estigma" data-en="WHO — Mental disorders and stigma" data-es="OMS — Trastornos mentales y estigma" data-zh="世界卫生组织 — 精神障碍与污名" data-hi="विश्व स्वास्थ्य संगठन — मानसिक विकार और कलंक" data-fr="OMS — Troubles mentaux et stigmatisation" data-it="OMS — Disturbi mentali e stigma" data-de="WHO — Psychische Störungen und Stigma">OMS — Transtornos mentais e estigma</a></li>
         </ul>
       </div>
     </section>
@@ -429,36 +388,28 @@
       <div class="wrap closing-inner">
         <div>
           <p class="eyebrow" data-pt="CONHECIMENTO PARA TODOS" data-en="KNOWLEDGE FOR EVERYONE"
-            data-es="CONOCIMIENTO PARA TODOS" data-zh="人人共享的知识" data-hi="सभी के लिए ज्ञान" data-fr="LE SAVOIR POUR TOUS"
-            data-it="CONOSCENZA PER TUTTI" data-de="WISSEN FÜR ALLE">CONHECIMENTO PARA TODOS</p>
+            data-es="CONOCIMIENTO PARA TODOS" data-zh="人人共享的知识" data-hi="सभी के लिए ज्ञान"
+            data-fr="LE SAVOIR POUR TOUS" data-it="CONOSCENZA PER TUTTI" data-de="WISSEN FÜR ALLE">CONHECIMENTO PARA TODOS</p>
           <h2 data-pt="Uma internet mais inclusiva começa com escolhas melhores."
             data-en="A more inclusive internet starts with better choices."
             data-es="Un internet más inclusivo comienza con mejores decisiones." data-zh="更包容的互联网始于更好的选择。"
             data-hi="एक अधिक समावेशी इंटरनेट बेहतर विकल्पों से शुरू होता है।"
-            data-fr="Un internet plus inclusif commence par de meilleurs choix."
-            data-it="Un internet più inclusivo nasce da scelte migliori."
-            data-de="Ein inklusiveres Internet beginnt mit besseren Entscheidungen.">Uma internet mais inclusiva começa
-            com
+            data-fr="Un internet plus inclusif commence par de meilleurs choix." data-it="Un internet più inclusivo nasce da scelte migliori." data-de="Ein inklusiveres Internet beginnt mit besseren Entscheidungen.">Uma internet mais inclusiva começa com
             escolhas melhores.</h2>
         </div><a class="btn light" href="#top" data-pt="Voltar ao início ↑" data-en="Back to top ↑"
-          data-es="Volver arriba ↑" data-zh="返回顶部 ↑" data-hi="शीर्ष पर वापस जाएं ↑" data-fr="Retour en haut ↑"
-          data-it="Torna all’inizio ↑" data-de="Zurück nach oben ↑">Voltar ao
+          data-es="Volver arriba ↑" data-zh="返回顶部 ↑" data-hi="शीर्ष पर वापस जाएं ↑" data-fr="Retour en haut ↑" data-it="Torna all’inizio ↑" data-de="Zurück nach oben ↑">Voltar ao
           início ↑</a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="wrap footer-row"><span>© <span id="year"></span>
-        <span data-pt="Mundo Inclusivo" data-en="Inclusive World" data-es="Mundo Inclusivo" data-zh="包容世界"
-            data-hi="समावेशी दुनिया" data-fr="Monde Inclusif" data-it="Mondo Inclusivo" data-de="Inklusive Welt"> Mundo Inclusivo</span>
-      </span><span data-pt="Projeto educativo · Tecnologia, ciência e inclusão"
+    <div class="wrap footer-row"><span>© <span id="year"></span> Mundo Inclusivo</span><span
+        data-pt="Projeto educativo · Tecnologia, ciência e inclusão"
         data-en="Educational project · Technology, science and inclusion"
         data-es="Proyecto educativo · Tecnología, ciencia e inclusión" data-zh="教育项目 · 科技、科学与包容"
         data-hi="शैक्षिक परियोजना · प्रौद्योगिकी, विज्ञान और समावेशन"
-        data-fr="Projet éducatif · Technologie, science et inclusion"
-        data-it="Progetto educativo · Tecnologia, scienza e inclusione"
-        data-de="Bildungsprojekt · Technologie, Wissenschaft und Inklusion">Projeto educativo · Tecnologia, ciência e
+        data-fr="Projet éducatif · Technologie, science et inclusion" data-it="Progetto educativo · Tecnologia, scienza e inclusione" data-de="Bildungsprojekt · Technologie, Wissenschaft und Inklusion">Projeto educativo · Tecnologia, ciência e
         inclusão</span></div>
   </footer>
 

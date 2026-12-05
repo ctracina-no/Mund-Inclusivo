@@ -1,4 +1,4 @@
-Mundo Inclusivo (Tecnologia para Todos)
+MUNDO INCLUSIVO
 
 Arquivos
 - index.html: estrutura do site

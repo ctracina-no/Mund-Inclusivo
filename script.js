@@ -4,7 +4,7 @@ const $ = (selector) => document.querySelector(selector);
 const $$ = (selector) => [...document.querySelectorAll(selector)];
 
 const LANGUAGES = ['pt', 'en', 'es', 'zh', 'hi', 'fr', 'it', 'de'];
-const STORAGE_KEY = 'techIncentivaPreferences';
+const STORAGE_KEY = 'mundoInclusivoPreferences';
 
 const content = { articles: [], sections: [] };
 let lang = 'pt';
@@ -110,7 +110,7 @@ function loadPreferences() {
 
   lang = LANGUAGES.includes(preferences.lang) ? preferences.lang : 'pt';
   font = Number.isFinite(preferences.font)
-    ? Math.min(150, Math.max(80, preferences.font))
+    ? Math.min(150, Math.max(80, Math.round(preferences.font / 10) * 10))
     : 100;
 
   const root = document.documentElement;
@@ -119,7 +119,7 @@ function loadPreferences() {
   if (preferences.theme === 'dark-mode') root.classList.add('dark-mode');
   if (preferences.theme === 'high-contrast') root.classList.add('high-contrast');
 
-  root.style.setProperty('--scale', String(font / 100));
+  applyFont();
   if ($('#lang')) $('#lang').value = lang;
   updateContrastButton();
 }
@@ -313,15 +313,51 @@ $('#contrast')?.addEventListener('click', () => {
   setTheme(root.classList.contains('high-contrast') ? 'light-mode' : 'high-contrast');
 });
 
-$('#fontUp')?.addEventListener('click', () => {
-  font = Math.min(150, font + 10);
+// Tamanho do texto: limites e passo usados também pelo visualizador do painel.
+const FONT_MIN = 80;
+const FONT_MAX = 150;
+const FONT_STEP = 10;
+const FONT_DEFAULT = 100;
+
+// Aplica o tamanho atual e atualiza o visualizador (barra em etapas + porcentagem).
+function applyFont() {
   document.documentElement.style.setProperty('--scale', String(font / 100));
+
+  const steps = $('#fontSteps');
+  if (steps) {
+    const total = (FONT_MAX - FONT_MIN) / FONT_STEP + 1;
+    if (steps.children.length !== total) {
+      steps.innerHTML = Array.from({ length: total }, (_, i) => {
+        const value = FONT_MIN + i * FONT_STEP;
+        return `<span class="font-step${value === FONT_DEFAULT ? ' is-default' : ''}" data-value="${value}"></span>`;
+      }).join('');
+    }
+    [...steps.children].forEach((step) => {
+      step.classList.toggle('on', Number(step.dataset.value) <= font);
+    });
+  }
+
+  const meter = $('#fontMeter');
+  if (meter) {
+    meter.setAttribute('aria-valuenow', String(font));
+    meter.setAttribute('aria-valuetext', `${font}%`);
+  }
+  if ($('#fontValue')) $('#fontValue').textContent = `${font}%`;
+
+  // Desativa o botão quando o limite foi atingido.
+  if ($('#fontDown')) $('#fontDown').disabled = font <= FONT_MIN;
+  if ($('#fontUp')) $('#fontUp').disabled = font >= FONT_MAX;
+}
+
+$('#fontUp')?.addEventListener('click', () => {
+  font = Math.min(FONT_MAX, font + FONT_STEP);
+  applyFont();
   savePreferences();
 });
 
 $('#fontDown')?.addEventListener('click', () => {
-  font = Math.max(80, font - 10);
-  document.documentElement.style.setProperty('--scale', String(font / 100));
+  font = Math.max(FONT_MIN, font - FONT_STEP);
+  applyFont();
   savePreferences();
 });
 

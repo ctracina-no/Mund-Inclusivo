@@ -1617,3 +1617,59 @@ html[data-color-vision]:not([data-color-vision="none"]) select:focus-visible {
     font-size: 1rem;
     line-height: 1.65;
 }
+
+/* Visualizador do tamanho do texto */
+.font-meter {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.font-steps {
+    display: flex;
+    gap: 4px;
+}
+
+.font-step {
+    position: relative;
+    flex: 1;
+    height: 10px;
+    border-radius: 5px;
+    background: var(--line);
+    transition: background .2s ease;
+}
+
+.font-step.on {
+    background: var(--blue);
+}
+
+/* Marca o tamanho padrão (100%) */
+.font-step.is-default::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 14px;
+    width: 2px;
+    height: 6px;
+    margin-left: -1px;
+    background: var(--muted);
+}
+
+.font-meter-labels {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-top: 6px;
+    font-size: .75rem;
+    color: var(--muted);
+}
+
+.font-meter-labels strong {
+    font-size: .95rem;
+    color: var(--ink);
+}
+
+.accessibility-buttons button:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
